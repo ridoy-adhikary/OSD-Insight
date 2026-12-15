@@ -1,0 +1,78 @@
+{
+  "title": "P7 Full LVIS Image Coverage Validation",
+  "created_at": "2026-11-07T06:42:03+08:00",
+  "overall_status": "PASS",
+  "scientific_p7": "NOT_EXECUTED",
+  "authorization": "train2017_acquisition_and_validation_only",
+  "archives": {
+    "train2017": {
+      "name": "train2017.zip",
+      "url": "http://images.cocodataset.org/zips/train2017.zip",
+      "path": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/downloads/train2017.zip",
+      "size_bytes": 19336861798,
+      "sha256": "69a8bb58ea5f8f99d24875f21416de2e9ded3178e903f1f7603e283b9e06d929",
+      "zip_integrity": "PASS",
+      "completed_at": "2026-11-07T06:42:03+08:00"
+    },
+    "val2017": {
+      "name": "val2017.zip",
+      "path": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/downloads/val2017.zip",
+      "url": "http://images.cocodataset.org/zips/val2017.zip",
+      "size_bytes": 815585330,
+      "sha256": "4f7e2ccb2866ec5041993c9cf2a952bbed69647b115d0f74da7ce8f4bef82f05",
+      "zip_integrity": "PASS",
+      "completed_at": "2026-11-06T16:18:46+08:00"
+    },
+    "lvis": {
+      "name": "lvis_v1_val.json.zip",
+      "path": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/downloads/lvis_v1_val.json.zip",
+      "url": "https://dl.fbaipublicfiles.com/LVIS/lvis_v1_val.json.zip",
+      "size_bytes": 64026968,
+      "sha256": "5cae9a3c79aadb667550c2b5dcf7f4d86e059a41ec91ef690225b667e28e9ba5",
+      "zip_integrity": "PASS",
+      "json_path": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/annotations/lvis_v1_val.json",
+      "json_sha256": "2bf946b92c3037f53c172d80017f5b74ea035f00a21b20e0766b3b638b2363f9",
+      "completed_at": "2026-11-06T14:22:35+08:00"
+    }
+  },
+  "coverage": {
+    "lvis_val_total": 19809,
+    "split_counts": {
+      "val2017": 4809,
+      "train2017": 15000,
+      "other": 0
+    },
+    "val2017_present": 4809,
+    "train2017_present": 15000,
+    "missing_count": 0,
+    "missing_sample": [],
+    "val2017_on_disk_jpgs": 5000,
+    "train2017_on_disk_jpgs": 118287,
+    "extra_val_not_in_lvis_refs": 191,
+    "decode_checked": 684,
+    "decode_fail": 0,
+    "dim_mismatch": 0
+  },
+  "annotations": {
+    "n_annotations": 244707,
+    "n_categories": 1203,
+    "bad_refs": 0,
+    "federated_missing": 0,
+    "status": "PASS"
+  },
+  "mapping": {
+    "ok": true,
+    "meta": "d716ea428cb0ef9973c5dc2b36aa93661948b61f7a6ab24c3cfadfed13a1098a",
+    "recomputed": "d716ea428cb0ef9973c5dc2b36aa93661948b61f7a6ab24c3cfadfed13a1098a",
+    "expected": "d716ea428cb0ef9973c5dc2b36aa93661948b61f7a6ab24c3cfadfed13a1098a"
+  },
+  "issues": [],
+  "preserved": {
+    "val2017_untouched_policy": true,
+    "resolved_categories_unchanged_required_sha": "d716ea428cb0ef9973c5dc2b36aa93661948b61f7a6ab24c3cfadfed13a1098a"
+  },
+  "limitations": [
+    "Decode checks are sampled, not every image.",
+    "Dataset validation is not scientific P7 authorization."
+  ]
+}

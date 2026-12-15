@@ -1,0 +1,7 @@
+method,score,n_pos,n_neg,auroc,auroc_lo,auroc_hi,fpr95,tpr_at_fpr95_thr,thr_at_tpr95,known_thr_frozen,note
+e1,e1,330,251,0.6083544609441024,0.549975629164696,0.6674939494864668,0.8884462151394422,0.9484848484848485,0.3431905031204224,0.65,Matched detections on unk-test images only (images that contain unknown GT); not full known-pool AUROC.
+e2,e2,330,251,0.697235301219365,0.6359192737491023,0.7587376712728217,0.7051792828685259,0.9484848484848485,0.7560988873243332,0.7,Matched detections on unk-test images only (images that contain unknown GT); not full known-pool AUROC.
+e4_legacy,e4_legacy,330,251,0.5055776892430279,0.44541947262673975,0.5722284792080959,0.9681274900398407,0.9484848484848485,0.5806123673915863,0.7,Matched detections on unk-test images only (images that contain unknown GT); not full known-pool AUROC.
+e4_sc,e4_sc,330,251,0.43433538572980807,0.37669913283001355,0.4987961609321168,0.9721115537848606,0.9484848484848485,0.5015410333871841,0.65,Matched detections on unk-test images only (images that contain unknown GT); not full known-pool AUROC.
+e5_legacy,e5_legacy,330,251,0.550066401062417,0.48807461713717315,0.6064573484224987,0.8286852589641435,0.9484848484848485,0.4930722460150719,0.45,Matched detections on unk-test images only (images that contain unknown GT); not full known-pool AUROC.
+energy,energy_neg,330,251,0.6734033562718822,0.6086665054832717,0.7328101784305364,0.6135458167330677,0.9484848484848485,6.347076416015625,0.65,Matched detections on unk-test images only (images that contain unknown GT); not full known-pool AUROC.

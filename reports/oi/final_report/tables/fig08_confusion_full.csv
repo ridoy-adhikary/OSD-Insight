@@ -1,0 +1,15 @@
+gt_unknown,predicted_known,count,method,matching
+Shelf,Bookcase,41,e1,exclusive_greedy
+Desk,Table,22,e1,exclusive_greedy
+Shelf,Book,4,e1,exclusive_greedy
+Printer,Mobile phone,3,e1,exclusive_greedy
+Printer,Table,3,e1,exclusive_greedy
+Headphones,Coffee cup,2,e1,exclusive_greedy
+Headphones,Lamp,2,e1,exclusive_greedy
+Shelf,Television,1,e1,exclusive_greedy
+Shelf,Table,1,e1,exclusive_greedy
+Desk,Computer keyboard,1,e1,exclusive_greedy
+Headphones,Handbag,1,e1,exclusive_greedy
+Headphones,Hat,1,e1,exclusive_greedy
+Bench,Chair,1,e1,exclusive_greedy
+Printer,Bookcase,1,e1,exclusive_greedy

@@ -1,0 +1,28 @@
+{
+  "audit_report": "research_tier_b/gated_auto/reports/P7_POST_EXECUTION_INDEPENDENT_AUDIT.md",
+  "audit_report_sha256": "f83ba718f46a6990c100cd1b46c846ddfb7e83279fd113612f49b452d6a09b06",
+  "audit_verdict": "PASS",
+  "counts": {
+    "n_annotations": 244707,
+    "n_images": 19809
+  },
+  "created_at": "2026-11-07T16:06:18.167455+00:00",
+  "grant_instance_id": "44f687ab-901d-47e1-b289-bfe561bf4be9",
+  "inference_rerun": false,
+  "integrity": {
+    "e1": "029c7c7606b81cf88ce9942aa9960c99a86ed551e9c47193249ceef2f2b111f9",
+    "eval_ann": "4d8da238ae56747ca97d7dfeb3c59d2b91a1ac6ae68afc9d2bd9a5603741b189",
+    "freeze_digest": "c49fee8f80a4e99c4a151ec272c8e07bfc6035010d9cdd071019420981f14c85",
+    "freeze_file": "862d2ac8a9c6053d3d1ee58d2b8c0d064cbabd21201add149ba3933fabd809c4",
+    "mapping_meta": "d716ea428cb0ef9973c5dc2b36aa93661948b61f7a6ab24c3cfadfed13a1098a",
+    "tier_a": "87/87"
+  },
+  "p8_entered": false,
+  "schema": "p7_reporting_seal_v1",
+  "scientific_artifact_sha256": {
+    "P7_EXECUTION_SUMMARY.json": "6a217da306abb403c7d2e71165ccc95a741ad0e7435ed88a6e9b8e84eb147bcc",
+    "P7_TRANSFER_METRICS.json": "09b5e268d000d6bec226cb12374625089154c5d64f3815586de52d1e04032ec7",
+    "P7_TRANSFER_METRICS_INNER.json": "1134201158814589b4c806965fe7c526a62480aa18bc3e896af7ec6f6756873e"
+  },
+  "scientific_artifacts_untouched": true
+}

@@ -1,0 +1,100 @@
+{
+  "title": "P7 Dataset Validation Report",
+  "created_at": "2026-11-06T16:18:58+08:00",
+  "overall_status": "FAIL",
+  "scientific_p7": "NOT_EXECUTED",
+  "archives": {
+    "lvis": {
+      "name": "lvis_v1_val.json.zip",
+      "path": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/downloads/lvis_v1_val.json.zip",
+      "url": "https://dl.fbaipublicfiles.com/LVIS/lvis_v1_val.json.zip",
+      "size_bytes": 64026968,
+      "sha256": "5cae9a3c79aadb667550c2b5dcf7f4d86e059a41ec91ef690225b667e28e9ba5",
+      "zip_integrity": "PASS",
+      "json_path": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/annotations/lvis_v1_val.json",
+      "json_sha256": "2bf946b92c3037f53c172d80017f5b74ea035f00a21b20e0766b3b638b2363f9",
+      "completed_at": "2026-11-06T14:22:35+08:00"
+    },
+    "val2017": {
+      "name": "val2017.zip",
+      "path": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/downloads/val2017.zip",
+      "url": "http://images.cocodataset.org/zips/val2017.zip",
+      "size_bytes": 815585330,
+      "sha256": "4f7e2ccb2866ec5041993c9cf2a952bbed69647b115d0f74da7ce8f4bef82f05",
+      "zip_integrity": "PASS",
+      "completed_at": "2026-11-06T16:18:46+08:00"
+    }
+  },
+  "extraction": {
+    "annotations_json": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/annotations/lvis_v1_val.json",
+    "val2017_dir": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/images/val2017",
+    "val2017_jpg_count": 5000
+  },
+  "lvis_json": {
+    "info": {
+      "year": 2020,
+      "version": "1",
+      "description": "LVIS 2020 Dataset",
+      "contributor": "Agrim Gupta, Piotr Dollar, Ross Girshick",
+      "url": "http://lvisdataset.org"
+    },
+    "n_images": 19809,
+    "n_annotations": 244707,
+    "n_categories": 1203,
+    "unique_image_ids": 19809,
+    "unique_category_ids": 1203,
+    "annotation_ref_failures": 0,
+    "invalid_bboxes": 0,
+    "federated_ok_images": 19809,
+    "federated_missing_images": 0,
+    "status": "PASS"
+  },
+  "coco_images": {
+    "split_counts_in_lvis_val": {
+      "val2017": 4809,
+      "train2017": 15000,
+      "other": 0
+    },
+    "val2017_present": 4809,
+    "val2017_missing": 0,
+    "train2017_referenced_not_downloaded": 15000,
+    "decode_checked": 384,
+    "decode_fail": 0,
+    "dim_mismatch": 0,
+    "unexpected_extra_files_note": "not enumerated exhaustively; on-disk count recorded",
+    "status": "PASS"
+  },
+  "category_mapping": {
+    "status": "FAIL",
+    "error": "conflicting roles for category id 301: known vs unknown",
+    "n_resolved": 0,
+    "n_known": 0,
+    "n_unknown": 0,
+    "n_excluded": 0,
+    "ambiguous_oi": [
+      "Coffee cup",
+      "Hat"
+    ],
+    "unresolved_synonyms_count": 0,
+    "resolved_categories_path": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/resolved_categories.json",
+    "resolved_categories_sha256": "5b8ffe92fb526a604f1e9d57016576541dfe5371522fb028c65eb7486db286ed",
+    "door_excluded_policy": true
+  },
+  "issues": [
+    "mapping: conflicting roles for category id 301: known vs unknown"
+  ],
+  "warnings": [
+    "LVIS val references 15000 train2017 images; train2017 was NOT in authorized acquisition scope (val2017 only). Full LVIS val image coverage is incomplete by design of this grant."
+  ],
+  "directories": {
+    "lvis_root": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7",
+    "downloads": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/downloads",
+    "annotations": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/annotations",
+    "images": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/images"
+  },
+  "limitations": [
+    "Authorized acquisition includes COCO val2017 only; LVIS val also references train2017 images.",
+    "Dataset validation \u2260 scientific P7 authorization.",
+    "Ambiguous Coffee cup / Hat mappings use synonym unions; not disambiguated by guessing."
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "manifest_type": "P6_REPORTING_SEAL",
+  "protocol": "R2.2.1",
+  "sealed_at": "2026-11-06T13:32:18",
+  "sealed_by": "human-cursor-p6-seal-p7-preauth",
+  "note": "Seal only; original P6 reports and experiment artifacts were not rewritten.",
+  "grant_instance_id": "8ea2cc35-7f31-43a3-883d-01a1a22e2275",
+  "grant_status": "CLOSED",
+  "audit_log_path": "gated_auto/logs/audit.jsonl",
+  "audit_log_terminal_event": "P6_ONLY_STOP",
+  "audit_log_terminal_ts": "2026-11-06T13:21:54",
+  "audit_sequence": [
+    "GRANT_INTENT",
+    "GRANT",
+    "CONSUME",
+    "PHASE_ENTER",
+    "TASK_START",
+    "TASK_END",
+    "CLOSE",
+    "P6_ONLY_STOP"
+  ],
+  "artifacts": {
+    "P6_EXPERIMENT_REPORT.md": {
+      "path": "gated_auto/reports/P6_EXPERIMENT_REPORT.md",
+      "sha256": "db5576cf2459897995fe347cbc965da3542309a9a2a12363640619dddaf8bb63",
+      "expected": "db5576cf2459897995fe347cbc965da3542309a9a2a12363640619dddaf8bb63"
+    },
+    "P6_INDEPENDENT_AUDIT.md": {
+      "path": "gated_auto/reports/P6_INDEPENDENT_AUDIT.md",
+      "sha256": "60a6835026d7dacc250db87b52837c888dba2a08ad15984711b68dfe7851ed92",
+      "expected": "60a6835026d7dacc250db87b52837c888dba2a08ad15984711b68dfe7851ed92"
+    },
+    "P6_EFFICIENCY_METRICS.json": {
+      "path": "experiments/p6/P6_EFFICIENCY_METRICS.json",
+      "sha256": "5282131f607e8b1c29213e47c1dbb7eac8408228c6a7a3dafef11f6cb5cfc46a",
+      "expected": "5282131f607e8b1c29213e47c1dbb7eac8408228c6a7a3dafef11f6cb5cfc46a",
+      "raw_reps_present": true,
+      "n_reps": 5,
+      "methods": [
+        "e1",
+        "energy",
+        "c2_nor",
+        "c2_full"
+      ]
+    },
+    "P6_ENV.json": {
+      "path": "experiments/p6/P6_ENV.json",
+      "sha256": "967145316f57fcf29125af18bbfb2ba64aa3bbd141c03b112159494bc582dd5f",
+      "expected": "967145316f57fcf29125af18bbfb2ba64aa3bbd141c03b112159494bc582dd5f"
+    }
+  },
+  "freeze": {
+    "path": "FREEZE.json",
+    "file_sha256": "862d2ac8a9c6053d3d1ee58d2b8c0d064cbabd21201add149ba3933fabd809c4",
+    "file_sha256_expected": "862d2ac8a9c6053d3d1ee58d2b8c0d064cbabd21201add149ba3933fabd809c4",
+    "payload_digest": "c49fee8f80a4e99c4a151ec272c8e07bfc6035010d9cdd071019420981f14c85",
+    "payload_digest_expected": "c49fee8f80a4e99c4a151ec272c8e07bfc6035010d9cdd071019420981f14c85",
+    "validate_freeze": [
+      true,
+      "OK"
+    ]
+  },
+  "prior_artifacts": {
+    "P3A_RESULTS.json": "44ff5127fe1935e0ddd5441870115e7f5604e49b8f272041449c9014b0b93644",
+    "P4_SENSITIVITY.json": "6f460ea69515620ecba6263201cf49d4d17b3214584f6f6f592883090d0a0256",
+    "P5_FINAL_TEST_METRICS.json": "054fcd35e63ab4b0d0cc729c795093bfbd7ad4978abffe3a23fd1523e0f6d15d",
+    "ONESHOT_COMMIT.json": "b1c9487d019a0f9a716273527cfb9151f407af8f7a3f42911b909fc20cc52b4d"
+  },
+  "verification": {
+    "report_hashes_match_expected": true,
+    "raw_measurements_unchanged": true,
+    "p6_grant_closed": true,
+    "audit_ends_P6_ONLY_STOP": true,
+    "freeze_unchanged": true,
+    "p4_p5_unchanged": true,
+    "tier_a_87_87": true,
+    "p7_unauthorized": true,
+    "overall": "PASS"
+  }
+}

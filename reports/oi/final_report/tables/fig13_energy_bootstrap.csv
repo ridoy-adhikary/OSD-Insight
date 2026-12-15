@@ -1,0 +1,4 @@
+method,point,lo,hi
+e1,86,68.0,105.0
+energy,87,69.0,107.0
+energy_minus_e1,1,-11.0,12.0

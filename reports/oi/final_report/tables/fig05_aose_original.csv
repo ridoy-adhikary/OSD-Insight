@@ -1,0 +1,7 @@
+method,raw_a_ose,source
+E1,86,audit_corrections/results/matched_compare_test.json (+ energy_baseline_corrected.json)
+E2,175,audit_corrections/results/matched_compare_test.json (+ energy_baseline_corrected.json)
+E4 legacy,108,audit_corrections/results/matched_compare_test.json (+ energy_baseline_corrected.json)
+E4_sc,115,audit_corrections/results/matched_compare_test.json (+ energy_baseline_corrected.json)
+E5 legacy,195,audit_corrections/results/matched_compare_test.json (+ energy_baseline_corrected.json)
+Energy,87,audit_corrections/results/matched_compare_test.json (+ energy_baseline_corrected.json)
