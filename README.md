@@ -8,7 +8,11 @@
 [![Env](https://img.shields.io/badge/conda-ridoy%20only-green)](docs/PROJECT.md)
 [![Remote](https://img.shields.io/badge/github-ridoy--adhikary%2FOSD--Insight-black)](https://github.com/ridoy-adhikary/OSD-Insight)
 
-Condition-aware calibration for **open-set object detection** on everyday objects: help a detector flag unfamiliar instances instead of forcing them into known classes.
+What happens when an object detector sees a category it never learned? **OSD-Insight** tests whether a detector can flag an unfamiliar object as unknown while still recognizing familiar objects.
+
+![Five annotated E1 examples from Open Images. Desk and shelf are near unknowns. Bench, printer and headphones are far unknowns.](docs/assets/open-set-examples.gif)
+
+The examples come from the [qualitative results](#qualitative-examples). Near unknowns resemble familiar classes more closely and caused more confusion in our experiments.
 
 | | |
 |--|--|
@@ -43,6 +47,10 @@ Condition-aware calibration for **open-set object detection** on everyday object
 ---
 
 ## Results at a glance
+
+**Energy recorded the fewest open-set errors in both evaluations.** A-OSE counts instances where the detector assigns a known label to an unknown object. Compare methods within each dataset because the two evaluations use different populations.
+
+![Open-set errors for Energy, E1 and C2_nor respectively. Open Images recorded 51, 73 and 73. LVIS recorded 781, 854 and 964.](docs/assets/error-comparison.gif)
 
 ### Open Images — failure structure
 
