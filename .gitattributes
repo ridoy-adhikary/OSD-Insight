@@ -1,0 +1,4 @@
+*.sh text eol=lf
+*.py text eol=lf
+*.svg -text -diff
+*.md whitespace=-blank-at-eol

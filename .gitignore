@@ -21,13 +21,13 @@ experiments/phases/p3a/cache/
 
 # --- local / non-publish ---
 archive/
+*.zip
+!**/.gitkeep
 .cursor/
 papers/**/*.pdf
 papers/*.pdf
 project_records/ACTIVITY_LOG.md
 project_records/CODE_CHANGES_LOG.md
-CONTRIBUTORS.md
-SHARE_WITH_TEAM.txt
 
 # --- python ---
 __pycache__/
@@ -54,3 +54,14 @@ Thumbs.db
 *.swp
 *.local.yaml
 *.local.json
+
+# Local inputs and packaging files
+dataset/ab_compare_oi_common/images/
+CONTRIBUTORS.md
+SHARE_WITH_TEAM.txt
+GITHUB_UPLOAD_MANIFEST.json
+*.pid
+*.logpath
+papers/_text/
+docs/_pdf_fonts/
+tools/gated_auto/reports/
