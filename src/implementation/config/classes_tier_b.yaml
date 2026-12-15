@@ -1,0 +1,62 @@
+# Tier B class roles (R2.2.1 §2.1). Known = Tier A 20 unchanged.
+protocol: R2.2.1
+dataset: open_images_v7
+
+known:
+  - Bottle
+  - Backpack
+  - Chair
+  - Coffee cup
+  - Book
+  - Laptop
+  - Mobile phone
+  - Computer keyboard
+  - Mouse
+  - Clock
+  - Vase
+  - Umbrella
+  - Handbag
+  - Suit
+  - Hat
+  - Table
+  - Couch
+  - Television
+  - Lamp
+  - Bookcase
+
+unknown_dev:
+  - Sink
+  - Toilet
+  - Mirror
+  - Refrigerator
+  - Microwave oven
+
+unknown_val:
+  - Camera
+  - Bowl
+  - Plate
+  - Computer monitor
+  - Curtain
+
+unknown_final_test:
+  - Door
+  - Bicycle
+  - Cabinetry
+  - Bed
+  - Guitar
+
+optional_stress_only:
+  - Sofa bed
+
+# Tier A unknowns — never enter Tier B pools
+tier_a_unknown_excluded:
+  - Suitcase
+  - Stool
+  - Mug
+  - Briefcase
+  - Wheelchair
+  - Bench
+  - Printer
+  - Headphones
+  - Desk
+  - Shelf

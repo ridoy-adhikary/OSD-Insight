@@ -1,0 +1,28 @@
+# P5 unk-final-test data configuration (R2.2.1).
+# data_root MUST be set explicitly (auth grant / runner kwarg / this file).
+# Never invent or auto-discover a final-test root.
+#
+# P1 `test_tier_b_unk_bbox.csv` is a combined test-split CSV (all Tier B unk).
+# Loader role-filters to unknown_final_test only (Door, Bicycle, Cabinetry, Bed, Guitar);
+# other protocol roles are skipped; unknown DisplayName mappings fail closed.
+# Original CSV is never modified.
+protocol: R2.2.1
+split: test
+data_root: null
+annotations_csv_relpath: annotations/test_tier_b_unk_bbox.csv
+images_dir_relpath: images/test
+validation_annotations_csv_relpath: annotations/validation_tier_b_unk_bbox.csv
+required_csv_columns:
+  - ImageID
+  - DisplayName
+  - XMin
+  - XMax
+  - YMin
+  - YMax
+role_filter_unknown_final_test: true
+reject_dev_val_pool_overlap: true
+# When validation CSV is absent (synthetic fixtures), overlap check is skipped unless
+# require_dev_val_overlap_check is forced true by the caller.
+require_all_final_test_classes_present: true
+min_images: 1
+min_boxes: 1

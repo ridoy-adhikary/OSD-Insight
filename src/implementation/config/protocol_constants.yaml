@@ -1,0 +1,22 @@
+protocol: R2.2.1
+det_thr: 0.3
+iou_thr: 0.5
+ap_epsilon: 0.05
+cutout_frac: 0.4
+rpc_batch_size: 8
+matching_primary: original_argmax
+matching_sensitivity: exclusive_greedy_iou
+u_sem_default: margin
+energy_known_if: less_than_tau
+c2_reject_rule: "(d < tau_d) OR (u_sem < tau_s AND r_pc < tau_r)"
+unk_dev_excluded_image_ids:
+  - 9be86e627afe9f7b
+  - a52964795b0e2475
+final_test_blocked_until_freeze_and_p5: true
+rpc_name: perturbation_consistency
+rpc_banned_aliases:
+  - localization reliability
+  - localization quality
+  - IoU uncertainty
+  - occlusion estimation
+  - visibility
