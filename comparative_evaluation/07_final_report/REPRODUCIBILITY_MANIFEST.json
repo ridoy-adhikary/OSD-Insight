@@ -1,0 +1,22 @@
+{
+  "created_at_utc": "2026-11-18T23:17:53.344564+00:00",
+  "project_root": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project",
+  "git_commit": "83bf4fb",
+  "conda_env": "ridoy",
+  "protected_hashes": {
+    "FREEZE.json": "862d2ac8a9c6053d3d1ee58d2b8c0d064cbabd21201add149ba3933fabd809c4",
+    "e1_baseline.pt": "029c7c7606b81cf88ce9942aa9960c99a86ed551e9c47193249ceef2f2b111f9",
+    "P7_TRANSFER_METRICS_INNER.json": "1134201158814589b4c806965fe7c526a62480aa18bc3e896af7ec6f6756873e",
+    "P5_FINAL_TEST_METRICS.json": "054fcd35e63ab4b0d0cc729c795093bfbd7ad4978abffe3a23fd1523e0f6d15d"
+  },
+  "commands_this_pass": [
+    "Read-only inspection under ridoy python",
+    "Wrote comparative_evaluation/** only",
+    "No GPU inference, no download, no P5/P7 rerun"
+  ],
+  "not_run": [
+    "common_oi_gpu_eval",
+    "tier_a_lvis_gpu_eval",
+    "p8"
+  ]
+}

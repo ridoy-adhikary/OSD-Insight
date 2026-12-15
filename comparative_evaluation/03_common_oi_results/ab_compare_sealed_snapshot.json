@@ -1,0 +1,10 @@
+{
+  "reference_only": true,
+  "primary_claim": {
+    "question": "Does C2_nor strictly lower A-OSE raw vs both E1 and Energy on common_test?",
+    "c2_nor_a_ose_raw": 73,
+    "e1_a_ose_raw": 73,
+    "energy_a_ose_raw": 51,
+    "c2_nor_wins": false
+  }
+}

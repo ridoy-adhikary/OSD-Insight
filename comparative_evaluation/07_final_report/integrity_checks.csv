@@ -1,0 +1,11 @@
+check_id,check,status,evidence_path,notes
+I1,Protected Tier A results not modified this pass,PASS,comparative_evaluation write-only,No writes to results/oi or audit_corrections/results
+I2,FREEZE.json unchanged (sha verified),PASS,862d2ac8…09c4,experiments/FREEZE.json
+I3,P5 not rerun/reopened,PASS,read-only metrics,experiments/phases/p5/
+I4,P7 not rerun/retuned,PASS,read-only metrics,experiments/phases/p7/
+I5,P8 not entered,PASS,p8_entered false in P7 summary/seal,P7_EXECUTION_SUMMARY.json
+I6,New outputs under comparative_evaluation/,PASS,tree created,comparative_evaluation/
+I7,Metrics traced to sealed JSON,PASS,RESULTS_SUMMARY.csv,07_final_report/
+I8,No thr selected on final-test/LVIS this pass,PASS,no new thr sweep,N/A
+I9,Common OI confirmatory not falsely claimed complete,PASS,BLOCKED in decision.json,01_feasibility_audit/decision.json
+I10,Sandbox CUDA false disclosed,PASS,environment.json,00_inventory/environment.json

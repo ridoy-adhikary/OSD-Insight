@@ -1,0 +1,38 @@
+{
+  "generated_at_utc": "2026-11-18T23:16:34.911279+00:00",
+  "tier_a_oi_split_id_counts": {
+    "train": 5151,
+    "validation": 1037,
+    "test": 1256
+  },
+  "tier_a_split_overlaps": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "p5_final_test": {
+    "n_images": 2212,
+    "n_unk_gt": 3260,
+    "classes": [
+      "Door",
+      "Bicycle",
+      "Cabinetry",
+      "Bed",
+      "Guitar"
+    ],
+    "status": "CONSUMED_ONESHOT_DO_NOT_REOPEN"
+  },
+  "p7_lvis": {
+    "n_images": 19809,
+    "n_annotations": 244707,
+    "unk_gt": 10115,
+    "status": "COMPLETE_SEALED_DO_NOT_RERUN"
+  },
+  "known_category_overlap": "identical_20",
+  "unknown_category_overlap": "disjoint",
+  "untouched_oi_final_test_available": false,
+  "notes": [
+    "No confirmatory untouched OI common test without new classes/download (Option A) or explicit exploratory reuse.",
+    "P5 and Tier A unknown_test are examined/sealed \u2014 not independent untouched tests."
+  ]
+}

@@ -1,0 +1,7 @@
+method,historical_source,historical_thr,usable_for_new_common_test,reason
+E1_tier_a_correction,matched_compare_test.json,0.65,no,Selected on Tier A unk-val; population-specific
+Energy_tier_a_correction,energy_baseline_corrected.json,-7.8287,no,Selected on Tier A energies
+E5_legacy_locked,tier_a_locked.json,0.45,no,Locked Tier A thr; E2/E4 inactive at 0.45
+E1_FREEZE,experiments/FREEZE.json,e1_tau_d=0.55,no,Selected under Tier B protocol pools
+Energy_FREEZE,experiments/FREEZE.json,tau_e≈-6.879,no,Do not import into new common test without reselect
+C2_nor_FREEZE,experiments/FREEZE.json,tau_d=0.5 tau_s=0 tau_r=0,no,Must reselect on shared common_val if new benchmark authorized

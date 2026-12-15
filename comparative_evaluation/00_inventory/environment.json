@@ -1,0 +1,10 @@
+{
+  "python": "3.10.22",
+  "conda_env": "ridoy",
+  "torch": "2.7.1+cu118",
+  "torchvision": "0.22.1+cu118",
+  "cuda_visible_in_this_session": false,
+  "note": "P7 historically ran on NVIDIA RTX A4000; current agent shell reports cuda False (sandbox).",
+  "git_commit": "83bf4fb",
+  "branch": "main"
+}

@@ -1,0 +1,8 @@
+method,tier,compatible_common_oi,compatible_lvis_zero_shot,requires,notes
+E1,A/B,yes,yes,e1_baseline.pt,Primary baseline; score-gate
+Energy,A/B,yes,yes,e1 logits,Primary classical OSOD baseline
+C2_nor,B,yes,yes,e1+prototypes+signals,Not equivalent to E5
+E2,A,yes_with_prototypes,limited,prototypes_roi,Semantic only; not C2
+E4_legacy,A,yes_with_rel,limited,reliability vis=1,Do not claim occlusion-aware
+E4_sc,A,yes_with_rel_sc,limited,reliability_sc,Scale+consistency
+E5_legacy,A,yes_with_head,limited,calibration_head_fixed.pt,Not equal to C2_nor

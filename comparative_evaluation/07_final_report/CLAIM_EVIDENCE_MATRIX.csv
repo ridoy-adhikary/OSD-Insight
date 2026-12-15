@@ -1,0 +1,10 @@
+claim_id,claim,status,evidence_summary,evidence_path
+C1,C2_nor beats Energy on P5 A-OSE,FALSE,P5 Energy 301 < C2 487,experiments/phases/p5/P5_FINAL_TEST_METRICS.json
+C2,C2_nor beats Energy on P7 A-OSE,FALSE,P7 Energy 781 < C2 964,experiments/phases/p7/P7_TRANSFER_METRICS_INNER.json
+C3,Tier B trained a better detector,FALSE,Shared E1 ckpt sha 029c7c76…,checkpoints/e1_baseline.pt + FREEZE
+C4,Tier A vs Tier B A-OSE is head-to-head,FALSE,Disjoint unknown categories/populations,category_mapping.csv
+C5,LVIS transfer evaluation completed,TRUE,19809/19809 scientific P7 + audit PASS,P7_TRANSFER_METRICS_INNER.json / P7_REPORTING_SEAL.json
+C6,P6 efficiency measured,TRUE,P6_EFFICIENCY_METRICS on unk_dev 30 imgs,experiments/phases/p6/P6_EFFICIENCY_METRICS.json
+C7,Visibility/occlusion-aware reliability validated,FALSE,vis hard-coded 1.0 historically,TIER_A_CORRECTION_REPORT.md
+C8,Confirmatory common-OI TierA vs TierB completed,FALSE,Blocked: no untouched test; GPU not run,decision.json
+C9,Energy strongest among sealed E1/Energy/C2,TRUE,"FREEZE, P5, P7 all Energy best A-OSE",PRIORITY_SEALS_ONEFILE.md

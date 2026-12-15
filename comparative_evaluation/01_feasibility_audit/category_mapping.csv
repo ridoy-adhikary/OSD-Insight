@@ -1,0 +1,46 @@
+name,tier_a_role,tier_b_role,overlap,notes
+Bottle,known,known,shared_known,
+Backpack,known,known,shared_known,
+Chair,known,known,shared_known,
+Coffee cup,known,known,shared_known,
+Book,known,known,shared_known,
+Laptop,known,known,shared_known,
+Mobile phone,known,known,shared_known,
+Computer keyboard,known,known,shared_known,
+Mouse,known,known,shared_known,
+Clock,known,known,shared_known,
+Vase,known,known,shared_known,
+Umbrella,known,known,shared_known,
+Handbag,known,known,shared_known,
+Suit,known,known,shared_known,
+Hat,known,known,shared_known,
+Table,known,known,shared_known,
+Couch,known,known,shared_known,
+Television,known,known,shared_known,
+Lamp,known,known,shared_known,
+Bookcase,known,known,shared_known,
+Suitcase,unknown_val,excluded,tier_a_only,excluded from Tier B protocol
+Stool,unknown_val,excluded,tier_a_only,excluded from Tier B protocol
+Mug,unknown_val,excluded,tier_a_only,excluded from Tier B protocol
+Briefcase,unknown_val,excluded,tier_a_only,excluded from Tier B protocol
+Wheelchair,unknown_val,excluded,tier_a_only,excluded from Tier B protocol
+Bench,unknown_test,excluded,tier_a_only,Tier A sealed test; not Tier B final
+Printer,unknown_test,excluded,tier_a_only,Tier A sealed test; not Tier B final
+Headphones,unknown_test,excluded,tier_a_only,Tier A sealed test; not Tier B final
+Desk,unknown_test,excluded,tier_a_only,Tier A sealed test; not Tier B final
+Shelf,unknown_test,excluded,tier_a_only,Tier A sealed test; not Tier B final
+Sink,none,unknown_dev,tier_b_only,
+Toilet,none,unknown_dev,tier_b_only,
+Mirror,none,unknown_dev,tier_b_only,
+Refrigerator,none,unknown_dev,tier_b_only,
+Microwave oven,none,unknown_dev,tier_b_only,
+Camera,none,unknown_val,tier_b_only,candidate for exploratory common if authorized
+Bowl,none,unknown_val,tier_b_only,candidate for exploratory common if authorized
+Plate,none,unknown_val,tier_b_only,candidate for exploratory common if authorized
+Computer monitor,none,unknown_val,tier_b_only,candidate for exploratory common if authorized
+Curtain,none,unknown_val,tier_b_only,candidate for exploratory common if authorized
+Door,none,unknown_final_test,tier_b_only,P5 consumed — do not reopen as new test
+Bicycle,none,unknown_final_test,tier_b_only,P5 consumed — do not reopen as new test
+Cabinetry,none,unknown_final_test,tier_b_only,P5 consumed — do not reopen as new test
+Bed,none,unknown_final_test,tier_b_only,P5 consumed — do not reopen as new test
+Guitar,none,unknown_final_test,tier_b_only,P5 consumed — do not reopen as new test

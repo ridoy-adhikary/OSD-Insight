@@ -1,0 +1,53 @@
+{
+  "source": "experiments/phases/p7/P7_TRANSFER_METRICS_INNER.json",
+  "rows": [
+    {
+      "method": "Energy",
+      "detector_ckpt_sha256": "029c7c7606b81cf88ce9942aa9960c99a86ed551e9c47193249ceef2f2b111f9",
+      "n_images": 19809,
+      "unk_gt": 10115,
+      "unk_localized": 1541,
+      "missed_unknown": 8574,
+      "recall": 0.15234799802273852,
+      "a_ose_raw": 781,
+      "a_ose_per_gt": 0.07721206129510627,
+      "thresholds_source": "FREEZE.stage_b_thresholds",
+      "recalibration": false,
+      "calibration_status": "zero_shot_frozen",
+      "compatibility": "sealed_p7",
+      "limitations": "Not a new Tier A-only LVIS run; uses shared-detector P7 scores"
+    },
+    {
+      "method": "E1",
+      "detector_ckpt_sha256": "029c7c7606b81cf88ce9942aa9960c99a86ed551e9c47193249ceef2f2b111f9",
+      "n_images": 19809,
+      "unk_gt": 10115,
+      "unk_localized": 1541,
+      "missed_unknown": 8574,
+      "recall": 0.15234799802273852,
+      "a_ose_raw": 854,
+      "a_ose_per_gt": 0.08442906574394464,
+      "thresholds_source": "FREEZE.stage_b_thresholds",
+      "recalibration": false,
+      "calibration_status": "zero_shot_frozen",
+      "compatibility": "sealed_p7",
+      "limitations": "Not a new Tier A-only LVIS run; uses shared-detector P7 scores"
+    },
+    {
+      "method": "C2_nor",
+      "detector_ckpt_sha256": "029c7c7606b81cf88ce9942aa9960c99a86ed551e9c47193249ceef2f2b111f9",
+      "n_images": 19809,
+      "unk_gt": 10115,
+      "unk_localized": 1541,
+      "missed_unknown": 8574,
+      "recall": 0.15234799802273852,
+      "a_ose_raw": 964,
+      "a_ose_per_gt": 0.09530400395452299,
+      "thresholds_source": "FREEZE.stage_b_thresholds",
+      "recalibration": false,
+      "calibration_status": "zero_shot_frozen",
+      "compatibility": "sealed_p7",
+      "limitations": "Not a new Tier A-only LVIS run; uses shared-detector P7 scores"
+    }
+  ]
+}

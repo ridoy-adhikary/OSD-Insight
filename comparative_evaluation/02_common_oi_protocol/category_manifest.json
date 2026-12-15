@@ -1,0 +1,10 @@
+{
+  "status": "DESIGN_ONLY",
+  "known_shared": [
+    "Bottle", "Backpack", "Chair", "Coffee cup", "Book", "Laptop", "Mobile phone",
+    "Computer keyboard", "Mouse", "Clock", "Vase", "Umbrella", "Handbag", "Suit",
+    "Hat", "Table", "Couch", "Television", "Lamp", "Bookcase"
+  ],
+  "unknown_common": null,
+  "note": "Unknown common set not finalized — confirmatory benchmark blocked pending Option A/B/C authorization."
+}

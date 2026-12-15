@@ -1,0 +1,75 @@
+{
+  "methods": [
+    {
+      "method": "e1",
+      "tier": "A",
+      "a_ose_raw": 672,
+      "unk_gt": 10115,
+      "unk_localized": 1541,
+      "recall": 0.15234799802273852,
+      "a_ose_per_gt": 0.06643598615916955,
+      "n_images": 19809,
+      "known_thr_source": "AB_COMPARE common_val Tier A sweep (this run)",
+      "threshold_frozen_before_lvis": true,
+      "evidence_class": "new_matched_lvis_tier_a_secondary",
+      "p7_overlap_note": "Same 19809 LVIS images as sealed P7; not independent replication"
+    },
+    {
+      "method": "e2",
+      "tier": "A",
+      "a_ose_raw": 1049,
+      "unk_gt": 10115,
+      "unk_localized": 1541,
+      "recall": 0.15234799802273852,
+      "a_ose_per_gt": 0.1037073652990608,
+      "n_images": 19809,
+      "known_thr_source": "AB_COMPARE common_val Tier A sweep (this run)",
+      "threshold_frozen_before_lvis": true,
+      "evidence_class": "new_matched_lvis_tier_a_secondary",
+      "p7_overlap_note": "Same 19809 LVIS images as sealed P7; not independent replication"
+    },
+    {
+      "method": "e4_legacy",
+      "tier": "A",
+      "a_ose_raw": 782,
+      "unk_gt": 10115,
+      "unk_localized": 1541,
+      "recall": 0.15234799802273852,
+      "a_ose_per_gt": 0.0773109243697479,
+      "n_images": 19809,
+      "known_thr_source": "AB_COMPARE common_val Tier A sweep (this run)",
+      "threshold_frozen_before_lvis": true,
+      "evidence_class": "new_matched_lvis_tier_a_secondary",
+      "p7_overlap_note": "Same 19809 LVIS images as sealed P7; not independent replication"
+    },
+    {
+      "method": "e4_sc",
+      "tier": "A",
+      "a_ose_raw": 803,
+      "unk_gt": 10115,
+      "unk_localized": 1541,
+      "recall": 0.15234799802273852,
+      "a_ose_per_gt": 0.07938704893722194,
+      "n_images": 19809,
+      "known_thr_source": "AB_COMPARE common_val Tier A sweep (this run)",
+      "threshold_frozen_before_lvis": true,
+      "evidence_class": "new_matched_lvis_tier_a_secondary",
+      "p7_overlap_note": "Same 19809 LVIS images as sealed P7; not independent replication"
+    },
+    {
+      "method": "e5_legacy",
+      "tier": "A",
+      "a_ose_raw": 1521,
+      "unk_gt": 10115,
+      "unk_localized": 1541,
+      "recall": 0.15234799802273852,
+      "a_ose_per_gt": 0.15037073652990607,
+      "n_images": 19809,
+      "known_thr_source": "AB_COMPARE common_val Tier A sweep (this run)",
+      "threshold_frozen_before_lvis": true,
+      "evidence_class": "new_matched_lvis_tier_a_secondary",
+      "p7_overlap_note": "Same 19809 LVIS images as sealed P7; not independent replication"
+    }
+  ],
+  "note": "P7 population overlap; not independent"
+}

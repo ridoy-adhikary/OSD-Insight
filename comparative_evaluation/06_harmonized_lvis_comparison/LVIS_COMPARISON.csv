@@ -1,0 +1,4 @@
+method,detector_ckpt_sha256,n_images,unk_gt,unk_localized,missed_unknown,recall,a_ose_raw,a_ose_per_gt,thresholds_source,recalibration,calibration_status,compatibility,limitations
+Energy,029c7c7606b81cf88ce9942aa9960c99a86ed551e9c47193249ceef2f2b111f9,19809,10115,1541,8574,0.15234799802273852,781,0.07721206129510627,FREEZE.stage_b_thresholds,False,zero_shot_frozen,sealed_p7,Not a new Tier A-only LVIS run; uses shared-detector P7 scores
+E1,029c7c7606b81cf88ce9942aa9960c99a86ed551e9c47193249ceef2f2b111f9,19809,10115,1541,8574,0.15234799802273852,854,0.08442906574394464,FREEZE.stage_b_thresholds,False,zero_shot_frozen,sealed_p7,Not a new Tier A-only LVIS run; uses shared-detector P7 scores
+C2_nor,029c7c7606b81cf88ce9942aa9960c99a86ed551e9c47193249ceef2f2b111f9,19809,10115,1541,8574,0.15234799802273852,964,0.09530400395452299,FREEZE.stage_b_thresholds,False,zero_shot_frozen,sealed_p7,Not a new Tier A-only LVIS run; uses shared-detector P7 scores
