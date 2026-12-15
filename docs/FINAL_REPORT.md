@@ -6,7 +6,8 @@
 **Framework (historical):** VSC-OSOD — Visibility- and Similarity-Calibrated Open-Set Object Detection  
 **Public name:** OSD-Insight  
 
-**Unified guide:** [`PROJECT.md`](PROJECT.md) · **Archived architecture/history markdown:** `archive/markdown_consolidated_20261109/`  
+**Collaborator hub:** [`PROJECT.md`](PROJECT.md) · long-form guide: `archive/github_layout_20261119/docs/COMPLETE_PROJECT_GUIDE.md` (local, gitignored)  
+**Unified setup guide:** [`PROJECT.md`](PROJECT.md) · **Archived architecture/history markdown:** `archive/markdown_consolidated_20261109/`  
 **Related seals:** `experiments/FREEZE.json` · `experiments/phases/p7/P7_TRANSFER_METRICS_INNER.json`
 
 ---
