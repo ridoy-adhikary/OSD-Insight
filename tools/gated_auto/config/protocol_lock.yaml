@@ -1,0 +1,4 @@
+protocol: R2.2.1
+design: research_tier_b/research_plan/GATED_AUTO_MODE_CONTROLLER_DESIGN.md
+manifest_proposal: research_tier_b/research_plan/PROPOSED_AUTHORIZATION_MANIFEST_MODE_B.md
+tier_a_csv: research_tier_b/TIER_A_FILE_HASHES.csv

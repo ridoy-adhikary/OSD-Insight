@@ -1,0 +1,17 @@
+order: [P2, P3a, P3b, P4, P5, P6, P7]
+p8_included: false
+allow_p6_without_p5: false
+mode_b_auto_transition: true
+auto_grant: false
+p5_requires_valid_freeze_digest: true
+p5_oneshot_final_test: true
+p5_require_allow_final_test_eval: true
+p5_require_final_test_data_root: true
+p6_role: efficiency
+p6_require_allow_lvis_dataset_access: false
+p7_role: lvis_frozen_transfer
+p7_require_allow_lvis_dataset_access: true
+p7_require_lvis_local_readable_root: true
+p7_require_p5_complete: true
+p7_require_freeze_integrity: true
+task_audit_events: [TASK_START, TASK_END, GPU_MONITOR_SAMPLE, GPU_MONITOR_FAIL, OVERNIGHT_START, OVERNIGHT_TICK, OVERNIGHT_STOP]

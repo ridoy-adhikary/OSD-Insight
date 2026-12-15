@@ -1,0 +1,1 @@
+"""Gated Auto Mode library."""

@@ -1,0 +1,17 @@
+session_wall_clock_max_hours: 72
+session_reserve_hours: 4
+session_reserve_allows_research: false
+phase_ceiling_hours:
+  P2: 5
+  P3a: 20
+  P3b: 10
+  P4: 3
+  P5: 6
+  P6: 12
+  P7: 12
+task_retries: 3
+heartbeat_stale_minutes: 15
+gpu_monitor_interval_seconds: 30
+gpu_monitor_max_consecutive_failures: 3
+gpu_monitor_fail_closed: true
+overnight_poll_seconds: 60

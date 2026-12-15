@@ -1,0 +1,24 @@
+protocol: R2.2.1
+digest_file: research_tier_b/FREEZE.sha256
+freeze_file: research_tier_b/FREEZE.json
+required_fields:
+  - protocol
+  - freeze_version
+  - stage_b_thresholds
+  - epsilon
+  - m0
+  - ap_procedure_version
+  - stage_a_decisions
+  - rpc_keep_drop
+  - excluded_image_ids
+  - gate_outcomes
+  - code_hashes
+required_stage_b_threshold_keys: [tau_d, tau_s, tau_r]
+required_stage_a_decision_keys:
+  - u_sem_choice
+  - rpc_decision
+  - delta
+  - latency_ms_per_image
+  - peak_vram_mb
+oneshot_final_test: true
+require_allow_final_test_eval: true
