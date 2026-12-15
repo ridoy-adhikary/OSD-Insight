@@ -1,0 +1,27 @@
+{
+  "experiment": "AB_COMPARE_OI_COMMON",
+  "status": "COMPLETE",
+  "execution_allowed": true,
+  "plan_doc": "docs/AB_COMPARE_OI_COMMON_PLAN.md",
+  "protections": {
+    "tier_a_results_readonly": true,
+    "freeze_json_immutable": true,
+    "p5_sealed_no_reopen": true,
+    "p7_sealed_no_reopen": true,
+    "no_detector_training": true,
+    "writes_only_under_this_tree": true
+  },
+  "dataset_option": "A",
+  "notes": "User-authorized Option A; detached nohup run (laptop may disconnect)",
+  "pid": 3257124,
+  "log": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/experiments/ab_compare_oi_common/logs/run_pipeline.log",
+  "updated_at": "2026-11-18T23:44:15.174323+00:00",
+  "error": "cannot identify image file '/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/dataset/ab_compare_oi_common/images/validation/fb6c95517d6a088c.jpg'",
+  "claim": {
+    "question": "Does C2_nor strictly lower A-OSE raw vs both E1 and Energy on common_test?",
+    "c2_nor_a_ose_raw": 73,
+    "e1_a_ose_raw": 73,
+    "energy_a_ose_raw": 51,
+    "c2_nor_wins": false
+  }
+}

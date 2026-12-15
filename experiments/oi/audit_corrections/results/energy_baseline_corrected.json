@@ -1,0 +1,69 @@
+{
+  "meta": {
+    "timestamp_utc": "2026-10-31T13:50:06.571770+00:00",
+    "protocol": "tier_a_correction_v1",
+    "seed": 0,
+    "python": "/home/sda/Users/temp_user/.conda/envs/ridoy/bin/python",
+    "checkpoint_sha256": {
+      "detector": "029c7c7606b81cf88ce9942aa9960c99a86ed551e9c47193249ceef2f2b111f9",
+      "calibration_head": "6b4827e697f5a4a535b631b47d9cbcb6a1c30647c3d9bf681692a7777ed6f8f2",
+      "prototypes": "d755aa238534548d8d49cccec2b58ad0b1ba6b3faf40c778136e127d9a7a06c7"
+    },
+    "git_commit": null,
+    "note": "Corrected eval; does not modify locked Tier A artifacts."
+  },
+  "energy_thr": -7.828682899475098,
+  "thr_stats": {
+    "n_known_energy": 761,
+    "n_unk_energy": 185,
+    "median_known": -8.33435344696045,
+    "median_unk": -7.323012351989746
+  },
+  "why_original_n4_had_14_gt": "Original N4 looped known-val OpenImagesDetection images and only counted co-occurring unknown_val boxes (14 on first 400). Corrected protocol uses dedicated unk-val (236 GT) and unk-test (379 GT) pools.",
+  "unk_val": {
+    "e1": {
+      "unk_gt": 236,
+      "unk_localized": 143,
+      "a_ose_raw": 143,
+      "missed_unknown": 93,
+      "false_known_assignments": 143,
+      "recall": 0.6059322033898306,
+      "a_ose_per_gt": 0.6059322033898306,
+      "n_images": 133
+    },
+    "energy": {
+      "unk_gt": 236,
+      "unk_localized": 143,
+      "a_ose_raw": 59,
+      "missed_unknown": 93,
+      "false_known_assignments": 59,
+      "recall": 0.6059322033898306,
+      "a_ose_per_gt": 0.25,
+      "n_images": 133
+    }
+  },
+  "unk_test": {
+    "e1": {
+      "unk_gt": 379,
+      "unk_localized": 199,
+      "a_ose_raw": 199,
+      "missed_unknown": 180,
+      "false_known_assignments": 199,
+      "recall": 0.525065963060686,
+      "a_ose_per_gt": 0.525065963060686,
+      "n_images": 239
+    },
+    "energy": {
+      "unk_gt": 379,
+      "unk_localized": 199,
+      "a_ose_raw": 87,
+      "missed_unknown": 180,
+      "false_known_assignments": 87,
+      "recall": 0.525065963060686,
+      "a_ose_per_gt": 0.22955145118733508,
+      "n_images": 239
+    }
+  },
+  "comparable_to_locked_e1_e5_table": true,
+  "note": "Energy thr tuned on validation energies only; unk-test evaluated once."
+}

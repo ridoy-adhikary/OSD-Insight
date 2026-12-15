@@ -1,0 +1,33 @@
+{
+  "ranking": [
+    {
+      "method": "energy",
+      "a_ose_raw": 51,
+      "a_ose_per_gt": 0.10669456066945607,
+      "recall": 0.3786610878661088,
+      "known_mAP50_known_val": 0.4994483470916748
+    },
+    {
+      "method": "e1",
+      "a_ose_raw": 73,
+      "a_ose_per_gt": 0.15271966527196654,
+      "recall": 0.3786610878661088,
+      "known_mAP50_known_val": 0.5043284155428409
+    },
+    {
+      "method": "c2_nor",
+      "a_ose_raw": 73,
+      "a_ose_per_gt": 0.15271966527196654,
+      "recall": 0.3786610878661088,
+      "known_mAP50_known_val": 0.5043284155428409
+    },
+    {
+      "method": "e2_usem",
+      "a_ose_raw": 181,
+      "a_ose_per_gt": 0.3786610878661088,
+      "recall": 0.3786610878661088,
+      "known_mAP50_known_val": 0.5472582500427962
+    }
+  ],
+  "primary": "a_ose_raw"
+}

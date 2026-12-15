@@ -1,0 +1,27 @@
+{
+  "n_calib_samples": 6740,
+  "n_unk_eval_images": 59,
+  "metrics": {
+    "e1": {
+      "unk_localized": 72,
+      "unk_gt": 85,
+      "a_ose": 72
+    },
+    "e2": {
+      "unk_localized": 76,
+      "unk_gt": 85,
+      "a_ose": 76
+    },
+    "e4": {
+      "unk_localized": 76,
+      "unk_gt": 85,
+      "a_ose": 76
+    },
+    "e5": {
+      "unk_localized": 0,
+      "unk_gt": 85,
+      "a_ose": 0
+    }
+  },
+  "checkpoint": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/experiments/e5_calibrated/calibration_head_real.pt"
+}

@@ -1,0 +1,32 @@
+{
+  "C2_nor_beats_energy_on_OI_AB": {
+    "supported": false,
+    "evidence": {
+      "question": "Does C2_nor strictly lower A-OSE raw vs both E1 and Energy on common_test?",
+      "c2_nor_a_ose_raw": 73,
+      "e1_a_ose_raw": 73,
+      "energy_a_ose_raw": 51,
+      "c2_nor_wins": false
+    }
+  },
+  "energy_best_A_OSE_TierB_OI_AB": {
+    "supported": true,
+    "a_ose": 51
+  },
+  "energy_best_A_OSE_TierB_LVIS_P7": {
+    "supported": true,
+    "a_ose": 781
+  },
+  "tier_a_suite_extension_OI": {
+    "supported": true,
+    "path": "open_images/metrics/tier_a_common_test.json"
+  },
+  "tier_a_suite_lvis": {
+    "supported": true,
+    "path": "lvis/metrics/tier_a_transfer.json"
+  },
+  "c2_full_included": {
+    "supported": false,
+    "reason": "RPC incompatible with AB cache"
+  }
+}

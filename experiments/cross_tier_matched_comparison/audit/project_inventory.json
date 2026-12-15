@@ -1,0 +1,11 @@
+{
+  "project_root": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project",
+  "git_commit": "83bf4fb",
+  "python": "/home/sda/Users/temp_user/.conda/envs/ridoy/bin/python",
+  "cuda_available": true,
+  "checkpoint_sha256": "029c7c7606b81cf88ce9942aa9960c99a86ed551e9c47193249ceef2f2b111f9",
+  "freeze_sha256": "862d2ac8a9c6053d3d1ee58d2b8c0d064cbabd21201add149ba3933fabd809c4",
+  "ab_compare_status": "COMPLETE",
+  "ab_compare_primary_claim_path": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/experiments/ab_compare_oi_common/metrics/primary_claim.json",
+  "timestamp": "2026-11-19T00:06:57.230764+00:00"
+}

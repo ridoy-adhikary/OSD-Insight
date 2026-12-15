@@ -1,0 +1,47 @@
+{
+  "E1": {
+    "tier": "A+B",
+    "compatible": true,
+    "note": "shared detector + matching"
+  },
+  "Energy": {
+    "tier": "B+impl",
+    "compatible": true,
+    "note": "Tier A historical via separate path"
+  },
+  "C2_nor": {
+    "tier": "B",
+    "compatible": true,
+    "note": "ignores r_pc; valid on AB cache"
+  },
+  "C2_full": {
+    "tier": "B",
+    "compatible": false,
+    "reason": "requires RPC; AB cache compute_rpc=false"
+  },
+  "e2_usem": {
+    "tier": "B proxy",
+    "compatible": true,
+    "note": "abl_u semantic proxy in AB run"
+  },
+  "E2": {
+    "tier": "A",
+    "compatible": true,
+    "impl": "score_image.e2"
+  },
+  "E4_legacy": {
+    "tier": "A",
+    "compatible": true,
+    "limit": "legacy rel vis=1"
+  },
+  "E4_sc": {
+    "tier": "A",
+    "compatible": true,
+    "limit": "no occlusion claim"
+  },
+  "E5_legacy": {
+    "tier": "A",
+    "compatible": true,
+    "requires": "calibration_head_fixed.pt"
+  }
+}

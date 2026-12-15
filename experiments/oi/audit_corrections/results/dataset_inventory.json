@@ -1,0 +1,1053 @@
+{
+  "lock": {
+    "documented_caps": {
+      "max_images_per_class_train": 200,
+      "max_images_per_class_val": 50,
+      "max_images_per_class_test": 50
+    },
+    "cap_unit": "images_per_DisplayName_class (intended sampling cap, not categories or instances)",
+    "twenty_five_five": "CATEGORY counts: 20 known / 5 unk_val / 5 unk_test"
+  },
+  "split_id_counts": {
+    "train": 5151,
+    "validation": 1037,
+    "test": 1256
+  },
+  "overlaps": {
+    "train_val": 0,
+    "train_test": 0,
+    "val_test": 0
+  },
+  "splits": {
+    "train": {
+      "cap": 200,
+      "groups": {
+        "known": {
+          "n_classes": 20,
+          "total_boxes": 10436,
+          "images_with_any": 3888,
+          "per_class": [
+            {
+              "class": "Bottle",
+              "images": 211,
+              "boxes": 1198,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Backpack",
+              "images": 203,
+              "boxes": 402,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Chair",
+              "images": 317,
+              "boxes": 1531,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Coffee cup",
+              "images": 271,
+              "boxes": 348,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Book",
+              "images": 232,
+              "boxes": 1239,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Laptop",
+              "images": 214,
+              "boxes": 391,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Mobile phone",
+              "images": 201,
+              "boxes": 318,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Computer keyboard",
+              "images": 219,
+              "boxes": 333,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Mouse",
+              "images": 200,
+              "boxes": 241,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Clock",
+              "images": 200,
+              "boxes": 244,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Vase",
+              "images": 200,
+              "boxes": 305,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Umbrella",
+              "images": 202,
+              "boxes": 403,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Handbag",
+              "images": 222,
+              "boxes": 295,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Suit",
+              "images": 234,
+              "boxes": 678,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Hat",
+              "images": 205,
+              "boxes": 333,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Table",
+              "images": 404,
+              "boxes": 795,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Couch",
+              "images": 201,
+              "boxes": 245,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Television",
+              "images": 202,
+              "boxes": 288,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Lamp",
+              "images": 201,
+              "boxes": 517,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Bookcase",
+              "images": 209,
+              "boxes": 332,
+              "exceeds_cap": true
+            }
+          ]
+        },
+        "unk_val": {
+          "n_classes": 5,
+          "total_boxes": 1539,
+          "images_with_any": 901,
+          "per_class": [
+            {
+              "class": "Suitcase",
+              "images": 214,
+              "boxes": 337,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Stool",
+              "images": 200,
+              "boxes": 439,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Mug",
+              "images": 200,
+              "boxes": 262,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Briefcase",
+              "images": 111,
+              "boxes": 162,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Wheelchair",
+              "images": 200,
+              "boxes": 339,
+              "exceeds_cap": false
+            }
+          ]
+        },
+        "unk_test": {
+          "n_classes": 5,
+          "total_boxes": 1844,
+          "images_with_any": 1072,
+          "per_class": [
+            {
+              "class": "Bench",
+              "images": 203,
+              "boxes": 393,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Printer",
+              "images": 200,
+              "boxes": 252,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Headphones",
+              "images": 200,
+              "boxes": 236,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Desk",
+              "images": 289,
+              "boxes": 356,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Shelf",
+              "images": 242,
+              "boxes": 607,
+              "exceeds_cap": true
+            }
+          ]
+        }
+      }
+    },
+    "validation": {
+      "cap": 50,
+      "groups": {
+        "known": {
+          "n_classes": 20,
+          "total_boxes": 1962,
+          "images_with_any": 874,
+          "per_class": [
+            {
+              "class": "Bottle",
+              "images": 52,
+              "boxes": 84,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Backpack",
+              "images": 24,
+              "boxes": 32,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Chair",
+              "images": 89,
+              "boxes": 203,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Coffee cup",
+              "images": 75,
+              "boxes": 94,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Book",
+              "images": 56,
+              "boxes": 430,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Laptop",
+              "images": 51,
+              "boxes": 69,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Mobile phone",
+              "images": 50,
+              "boxes": 70,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Computer keyboard",
+              "images": 54,
+              "boxes": 58,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Mouse",
+              "images": 45,
+              "boxes": 55,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Clock",
+              "images": 21,
+              "boxes": 24,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Vase",
+              "images": 50,
+              "boxes": 71,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Umbrella",
+              "images": 27,
+              "boxes": 35,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Handbag",
+              "images": 50,
+              "boxes": 81,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Suit",
+              "images": 54,
+              "boxes": 81,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Hat",
+              "images": 51,
+              "boxes": 80,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Table",
+              "images": 135,
+              "boxes": 239,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Couch",
+              "images": 49,
+              "boxes": 61,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Television",
+              "images": 39,
+              "boxes": 44,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Lamp",
+              "images": 40,
+              "boxes": 79,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Bookcase",
+              "images": 51,
+              "boxes": 72,
+              "exceeds_cap": true
+            }
+          ]
+        },
+        "unk_val": {
+          "n_classes": 5,
+          "total_boxes": 236,
+          "images_with_any": 133,
+          "per_class": [
+            {
+              "class": "Suitcase",
+              "images": 23,
+              "boxes": 33,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Stool",
+              "images": 18,
+              "boxes": 32,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Mug",
+              "images": 41,
+              "boxes": 47,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Briefcase",
+              "images": 5,
+              "boxes": 7,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Wheelchair",
+              "images": 48,
+              "boxes": 117,
+              "exceeds_cap": false
+            }
+          ]
+        },
+        "unk_test": {
+          "n_classes": 5,
+          "total_boxes": 378,
+          "images_with_any": 191,
+          "per_class": [
+            {
+              "class": "Bench",
+              "images": 6,
+              "boxes": 9,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Printer",
+              "images": 21,
+              "boxes": 21,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Headphones",
+              "images": 39,
+              "boxes": 40,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Desk",
+              "images": 64,
+              "boxes": 112,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Shelf",
+              "images": 76,
+              "boxes": 196,
+              "exceeds_cap": true
+            }
+          ]
+        }
+      }
+    },
+    "test": {
+      "cap": 50,
+      "groups": {
+        "known": {
+          "n_classes": 20,
+          "total_boxes": 2331,
+          "images_with_any": 1020,
+          "per_class": [
+            {
+              "class": "Bottle",
+              "images": 54,
+              "boxes": 135,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Backpack",
+              "images": 51,
+              "boxes": 64,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Chair",
+              "images": 97,
+              "boxes": 209,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Coffee cup",
+              "images": 79,
+              "boxes": 92,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Book",
+              "images": 61,
+              "boxes": 539,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Laptop",
+              "images": 51,
+              "boxes": 59,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Mobile phone",
+              "images": 54,
+              "boxes": 72,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Computer keyboard",
+              "images": 55,
+              "boxes": 60,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Mouse",
+              "images": 50,
+              "boxes": 56,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Clock",
+              "images": 50,
+              "boxes": 66,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Vase",
+              "images": 51,
+              "boxes": 63,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Umbrella",
+              "images": 50,
+              "boxes": 120,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Handbag",
+              "images": 58,
+              "boxes": 65,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Suit",
+              "images": 53,
+              "boxes": 82,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Hat",
+              "images": 52,
+              "boxes": 88,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Table",
+              "images": 164,
+              "boxes": 283,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Couch",
+              "images": 51,
+              "boxes": 61,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Television",
+              "images": 50,
+              "boxes": 51,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Lamp",
+              "images": 50,
+              "boxes": 84,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Bookcase",
+              "images": 52,
+              "boxes": 82,
+              "exceeds_cap": true
+            }
+          ]
+        },
+        "unk_val": {
+          "n_classes": 5,
+          "total_boxes": 398,
+          "images_with_any": 209,
+          "per_class": [
+            {
+              "class": "Suitcase",
+              "images": 52,
+              "boxes": 81,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Stool",
+              "images": 50,
+              "boxes": 79,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Mug",
+              "images": 50,
+              "boxes": 57,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Briefcase",
+              "images": 17,
+              "boxes": 20,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Wheelchair",
+              "images": 50,
+              "boxes": 161,
+              "exceeds_cap": false
+            }
+          ]
+        },
+        "unk_test": {
+          "n_classes": 5,
+          "total_boxes": 422,
+          "images_with_any": 250,
+          "per_class": [
+            {
+              "class": "Bench",
+              "images": 8,
+              "boxes": 15,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Printer",
+              "images": 50,
+              "boxes": 52,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Headphones",
+              "images": 50,
+              "boxes": 59,
+              "exceeds_cap": false
+            },
+            {
+              "class": "Desk",
+              "images": 71,
+              "boxes": 98,
+              "exceeds_cap": true
+            },
+            {
+              "class": "Shelf",
+              "images": 89,
+              "boxes": 198,
+              "exceeds_cap": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "cap_violations": [
+    {
+      "split": "train",
+      "class": "Bottle",
+      "group": "known",
+      "images": 211,
+      "cap": 200,
+      "boxes": 1198
+    },
+    {
+      "split": "train",
+      "class": "Backpack",
+      "group": "known",
+      "images": 203,
+      "cap": 200,
+      "boxes": 402
+    },
+    {
+      "split": "train",
+      "class": "Chair",
+      "group": "known",
+      "images": 317,
+      "cap": 200,
+      "boxes": 1531
+    },
+    {
+      "split": "train",
+      "class": "Coffee cup",
+      "group": "known",
+      "images": 271,
+      "cap": 200,
+      "boxes": 348
+    },
+    {
+      "split": "train",
+      "class": "Book",
+      "group": "known",
+      "images": 232,
+      "cap": 200,
+      "boxes": 1239
+    },
+    {
+      "split": "train",
+      "class": "Laptop",
+      "group": "known",
+      "images": 214,
+      "cap": 200,
+      "boxes": 391
+    },
+    {
+      "split": "train",
+      "class": "Mobile phone",
+      "group": "known",
+      "images": 201,
+      "cap": 200,
+      "boxes": 318
+    },
+    {
+      "split": "train",
+      "class": "Computer keyboard",
+      "group": "known",
+      "images": 219,
+      "cap": 200,
+      "boxes": 333
+    },
+    {
+      "split": "train",
+      "class": "Umbrella",
+      "group": "known",
+      "images": 202,
+      "cap": 200,
+      "boxes": 403
+    },
+    {
+      "split": "train",
+      "class": "Handbag",
+      "group": "known",
+      "images": 222,
+      "cap": 200,
+      "boxes": 295
+    },
+    {
+      "split": "train",
+      "class": "Suit",
+      "group": "known",
+      "images": 234,
+      "cap": 200,
+      "boxes": 678
+    },
+    {
+      "split": "train",
+      "class": "Hat",
+      "group": "known",
+      "images": 205,
+      "cap": 200,
+      "boxes": 333
+    },
+    {
+      "split": "train",
+      "class": "Table",
+      "group": "known",
+      "images": 404,
+      "cap": 200,
+      "boxes": 795
+    },
+    {
+      "split": "train",
+      "class": "Couch",
+      "group": "known",
+      "images": 201,
+      "cap": 200,
+      "boxes": 245
+    },
+    {
+      "split": "train",
+      "class": "Television",
+      "group": "known",
+      "images": 202,
+      "cap": 200,
+      "boxes": 288
+    },
+    {
+      "split": "train",
+      "class": "Lamp",
+      "group": "known",
+      "images": 201,
+      "cap": 200,
+      "boxes": 517
+    },
+    {
+      "split": "train",
+      "class": "Bookcase",
+      "group": "known",
+      "images": 209,
+      "cap": 200,
+      "boxes": 332
+    },
+    {
+      "split": "train",
+      "class": "Suitcase",
+      "group": "unk_val",
+      "images": 214,
+      "cap": 200,
+      "boxes": 337
+    },
+    {
+      "split": "train",
+      "class": "Bench",
+      "group": "unk_test",
+      "images": 203,
+      "cap": 200,
+      "boxes": 393
+    },
+    {
+      "split": "train",
+      "class": "Desk",
+      "group": "unk_test",
+      "images": 289,
+      "cap": 200,
+      "boxes": 356
+    },
+    {
+      "split": "train",
+      "class": "Shelf",
+      "group": "unk_test",
+      "images": 242,
+      "cap": 200,
+      "boxes": 607
+    },
+    {
+      "split": "validation",
+      "class": "Bottle",
+      "group": "known",
+      "images": 52,
+      "cap": 50,
+      "boxes": 84
+    },
+    {
+      "split": "validation",
+      "class": "Chair",
+      "group": "known",
+      "images": 89,
+      "cap": 50,
+      "boxes": 203
+    },
+    {
+      "split": "validation",
+      "class": "Coffee cup",
+      "group": "known",
+      "images": 75,
+      "cap": 50,
+      "boxes": 94
+    },
+    {
+      "split": "validation",
+      "class": "Book",
+      "group": "known",
+      "images": 56,
+      "cap": 50,
+      "boxes": 430
+    },
+    {
+      "split": "validation",
+      "class": "Laptop",
+      "group": "known",
+      "images": 51,
+      "cap": 50,
+      "boxes": 69
+    },
+    {
+      "split": "validation",
+      "class": "Computer keyboard",
+      "group": "known",
+      "images": 54,
+      "cap": 50,
+      "boxes": 58
+    },
+    {
+      "split": "validation",
+      "class": "Suit",
+      "group": "known",
+      "images": 54,
+      "cap": 50,
+      "boxes": 81
+    },
+    {
+      "split": "validation",
+      "class": "Hat",
+      "group": "known",
+      "images": 51,
+      "cap": 50,
+      "boxes": 80
+    },
+    {
+      "split": "validation",
+      "class": "Table",
+      "group": "known",
+      "images": 135,
+      "cap": 50,
+      "boxes": 239
+    },
+    {
+      "split": "validation",
+      "class": "Bookcase",
+      "group": "known",
+      "images": 51,
+      "cap": 50,
+      "boxes": 72
+    },
+    {
+      "split": "validation",
+      "class": "Desk",
+      "group": "unk_test",
+      "images": 64,
+      "cap": 50,
+      "boxes": 112
+    },
+    {
+      "split": "validation",
+      "class": "Shelf",
+      "group": "unk_test",
+      "images": 76,
+      "cap": 50,
+      "boxes": 196
+    },
+    {
+      "split": "test",
+      "class": "Bottle",
+      "group": "known",
+      "images": 54,
+      "cap": 50,
+      "boxes": 135
+    },
+    {
+      "split": "test",
+      "class": "Backpack",
+      "group": "known",
+      "images": 51,
+      "cap": 50,
+      "boxes": 64
+    },
+    {
+      "split": "test",
+      "class": "Chair",
+      "group": "known",
+      "images": 97,
+      "cap": 50,
+      "boxes": 209
+    },
+    {
+      "split": "test",
+      "class": "Coffee cup",
+      "group": "known",
+      "images": 79,
+      "cap": 50,
+      "boxes": 92
+    },
+    {
+      "split": "test",
+      "class": "Book",
+      "group": "known",
+      "images": 61,
+      "cap": 50,
+      "boxes": 539
+    },
+    {
+      "split": "test",
+      "class": "Laptop",
+      "group": "known",
+      "images": 51,
+      "cap": 50,
+      "boxes": 59
+    },
+    {
+      "split": "test",
+      "class": "Mobile phone",
+      "group": "known",
+      "images": 54,
+      "cap": 50,
+      "boxes": 72
+    },
+    {
+      "split": "test",
+      "class": "Computer keyboard",
+      "group": "known",
+      "images": 55,
+      "cap": 50,
+      "boxes": 60
+    },
+    {
+      "split": "test",
+      "class": "Vase",
+      "group": "known",
+      "images": 51,
+      "cap": 50,
+      "boxes": 63
+    },
+    {
+      "split": "test",
+      "class": "Handbag",
+      "group": "known",
+      "images": 58,
+      "cap": 50,
+      "boxes": 65
+    },
+    {
+      "split": "test",
+      "class": "Suit",
+      "group": "known",
+      "images": 53,
+      "cap": 50,
+      "boxes": 82
+    },
+    {
+      "split": "test",
+      "class": "Hat",
+      "group": "known",
+      "images": 52,
+      "cap": 50,
+      "boxes": 88
+    },
+    {
+      "split": "test",
+      "class": "Table",
+      "group": "known",
+      "images": 164,
+      "cap": 50,
+      "boxes": 283
+    },
+    {
+      "split": "test",
+      "class": "Couch",
+      "group": "known",
+      "images": 51,
+      "cap": 50,
+      "boxes": 61
+    },
+    {
+      "split": "test",
+      "class": "Bookcase",
+      "group": "known",
+      "images": 52,
+      "cap": 50,
+      "boxes": 82
+    },
+    {
+      "split": "test",
+      "class": "Suitcase",
+      "group": "unk_val",
+      "images": 52,
+      "cap": 50,
+      "boxes": 81
+    },
+    {
+      "split": "test",
+      "class": "Desk",
+      "group": "unk_test",
+      "images": 71,
+      "cap": 50,
+      "boxes": 98
+    },
+    {
+      "split": "test",
+      "class": "Shelf",
+      "group": "unk_test",
+      "images": 89,
+      "cap": 50,
+      "boxes": 198
+    }
+  ],
+  "explanation": "SUBSET_LOCK / classes.yaml limits are intended as download/sampling caps (max images per class). On disk, filtered_bbox.csv retains more images than those caps for several classes (e.g. Chair/Table on train). The 20/5/5 figure refers to CATEGORIES, not images. This inventory does NOT change the locked split.",
+  "recommendation": "Either (a) update SUBSET_LOCK text to 'soft target / exceeded on disk' with this inventory attached, or (b) user-unlock and refilter \u2014 not done in this correction."
+}

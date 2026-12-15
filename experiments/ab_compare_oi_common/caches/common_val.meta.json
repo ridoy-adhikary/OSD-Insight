@@ -1,0 +1,13 @@
+{
+  "cache": "common_val",
+  "n_images": 214,
+  "n_requested": 214,
+  "skipped_unreadable": [],
+  "det_thr": 0.05,
+  "elapsed_s": 21.495383011177182,
+  "ms_per_image": 100.44571500550086,
+  "peak_vram_mb": 666.59033203125,
+  "device": "cuda:0",
+  "compute_rpc": false,
+  "note": "r_pc\u22611; primary methods are e1/energy/c2_nor (c2_nor ignores r_pc)"
+}

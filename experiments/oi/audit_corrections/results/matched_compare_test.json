@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "timestamp_utc": "2026-10-31T13:48:47.064738+00:00",
+    "protocol": "tier_a_correction_v1",
+    "seed": 0,
+    "python": "/home/sda/Users/temp_user/.conda/envs/ridoy/bin/python",
+    "checkpoint_sha256": {
+      "detector": "029c7c7606b81cf88ce9942aa9960c99a86ed551e9c47193249ceef2f2b111f9",
+      "calibration_head": "6b4827e697f5a4a535b631b47d9cbcb6a1c30647c3d9bf681692a7777ed6f8f2",
+      "prototypes": "d755aa238534548d8d49cccec2b58ad0b1ba6b3faf40c778136e127d9a7a06c7"
+    },
+    "git_commit": null,
+    "note": "Corrected eval; does not modify locked Tier A artifacts."
+  },
+  "e1_ref_known_mAP50": 0.50469000568844,
+  "selection": {
+    "e1": {
+      "known_thr": 0.65,
+      "rule": "min_a_ose_among_knownAP_within_tol",
+      "val_known_mAP50": 0.4585037076391972,
+      "val_known_mAP75": 0.328981677388822,
+      "val_a_ose_raw": 87,
+      "val_recall": 0.6059322033898306,
+      "val_missed_unknown": 93
+    },
+    "e2": {
+      "known_thr": 0.7,
+      "rule": "min_a_ose_among_knownAP_within_tol",
+      "val_known_mAP50": 0.48781364231630614,
+      "val_known_mAP75": 0.3378135255277565,
+      "val_a_ose_raw": 120,
+      "val_recall": 0.6059322033898306,
+      "val_missed_unknown": 93
+    },
+    "e4_legacy": {
+      "known_thr": 0.7,
+      "rule": "min_a_ose_among_knownAP_within_tol",
+      "val_known_mAP50": 0.4698197361769695,
+      "val_known_mAP75": 0.3317300365044149,
+      "val_a_ose_raw": 87,
+      "val_recall": 0.6059322033898306,
+      "val_missed_unknown": 93
+    },
+    "e4_sc": {
+      "known_thr": 0.65,
+      "rule": "min_a_ose_among_knownAP_within_tol",
+      "val_known_mAP50": 0.4726451298607562,
+      "val_known_mAP75": 0.33356492767228096,
+      "val_a_ose_raw": 89,
+      "val_recall": 0.6059322033898306,
+      "val_missed_unknown": 93
+    },
+    "e5_legacy": {
+      "known_thr": 0.45,
+      "rule": "min_a_ose_among_knownAP_within_tol",
+      "val_known_mAP50": 0.4978014578328304,
+      "val_known_mAP75": 0.3406120758130531,
+      "val_a_ose_raw": 138,
+      "val_recall": 0.6059322033898306,
+      "val_missed_unknown": 93
+    }
+  },
+  "table": [
+    {
+      "method": "e1",
+      "known_thr": 0.65,
+      "selection_rule": "min_a_ose_among_knownAP_within_tol",
+      "val_known_mAP50": 0.4585037076391972,
+      "val_known_mAP75": 0.328981677388822,
+      "known_mAP50_at_selected_thr": 0.4585037076391972,
+      "known_mAP75_at_selected_thr": 0.328981677388822,
+      "unk_gt": 379,
+      "unk_localized": 199,
+      "a_ose_raw": 86,
+      "missed_unknown": 180,
+      "false_known_assignments": 86,
+      "recall": 0.525065963060686,
+      "a_ose_per_gt": 0.22691292875989447,
+      "n_images": 239
+    },
+    {
+      "method": "e2",
+      "known_thr": 0.7,
+      "selection_rule": "min_a_ose_among_knownAP_within_tol",
+      "val_known_mAP50": 0.48781364231630614,
+      "val_known_mAP75": 0.3378135255277565,
+      "known_mAP50_at_selected_thr": 0.48781364231630614,
+      "known_mAP75_at_selected_thr": 0.3378135255277565,
+      "unk_gt": 379,
+      "unk_localized": 199,
+      "a_ose_raw": 175,
+      "missed_unknown": 180,
+      "false_known_assignments": 175,
+      "recall": 0.525065963060686,
+      "a_ose_per_gt": 0.46174142480211083,
+      "n_images": 239
+    },
+    {
+      "method": "e4_legacy",
+      "known_thr": 0.7,
+      "selection_rule": "min_a_ose_among_knownAP_within_tol",
+      "val_known_mAP50": 0.4698197361769695,
+      "val_known_mAP75": 0.3317300365044149,
+      "known_mAP50_at_selected_thr": 0.4698197361769695,
+      "known_mAP75_at_selected_thr": 0.3317300365044149,
+      "unk_gt": 379,
+      "unk_localized": 199,
+      "a_ose_raw": 108,
+      "missed_unknown": 180,
+      "false_known_assignments": 108,
+      "recall": 0.525065963060686,
+      "a_ose_per_gt": 0.2849604221635884,
+      "n_images": 239
+    },
+    {
+      "method": "e4_sc",
+      "known_thr": 0.65,
+      "selection_rule": "min_a_ose_among_knownAP_within_tol",
+      "val_known_mAP50": 0.4726451298607562,
+      "val_known_mAP75": 0.33356492767228096,
+      "known_mAP50_at_selected_thr": 0.4726451298607562,
+      "known_mAP75_at_selected_thr": 0.33356492767228096,
+      "unk_gt": 379,
+      "unk_localized": 199,
+      "a_ose_raw": 115,
+      "missed_unknown": 180,
+      "false_known_assignments": 115,
+      "recall": 0.525065963060686,
+      "a_ose_per_gt": 0.3034300791556728,
+      "n_images": 239
+    },
+    {
+      "method": "e5_legacy",
+      "known_thr": 0.45,
+      "selection_rule": "min_a_ose_among_knownAP_within_tol",
+      "val_known_mAP50": 0.4978014578328304,
+      "val_known_mAP75": 0.3406120758130531,
+      "known_mAP50_at_selected_thr": 0.4978014578328304,
+      "known_mAP75_at_selected_thr": 0.3406120758130531,
+      "unk_gt": 379,
+      "unk_localized": 199,
+      "a_ose_raw": 195,
+      "missed_unknown": 180,
+      "false_known_assignments": 195,
+      "recall": 0.525065963060686,
+      "a_ose_per_gt": 0.5145118733509235,
+      "n_images": 239
+    }
+  ],
+  "decision_note": "Remain Tier A unless a method clearly reduces a_ose_raw vs e1/e2/e4 at matched known AP. Do not claim Tier B from this correction alone."
+}

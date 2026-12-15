@@ -1,0 +1,6 @@
+{
+  "n_known_val_images": 400,
+  "n_unk_val_images": 133,
+  "n_unk_test_images": 239,
+  "device": "cuda:0"
+}

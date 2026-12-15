@@ -1,0 +1,36 @@
+dataset: open_images_v7
+experiment: AB_COMPARE_OI_COMMON
+option: A
+known:
+  - Bottle
+  - Backpack
+  - Chair
+  - Coffee cup
+  - Book
+  - Laptop
+  - Mobile phone
+  - Computer keyboard
+  - Mouse
+  - Clock
+  - Vase
+  - Umbrella
+  - Handbag
+  - Suit
+  - Hat
+  - Table
+  - Couch
+  - Television
+  - Lamp
+  - Bookcase
+unknown_val:
+  - Knife
+  - Spoon
+  - Wine glass
+  - Flowerpot
+  - Pillow
+unknown_test:
+  - Toy
+  - Pen
+  - Poster
+  - Picture frame
+  - Candle
