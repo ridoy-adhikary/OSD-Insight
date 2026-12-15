@@ -1,0 +1,20 @@
+{
+  "step": "N4",
+  "energy_thr": -8.298901557922363,
+  "e1": {
+    "unk_localized": 12,
+    "unk_gt": 14,
+    "a_ose": 12,
+    "recall": 0.8571428571428571,
+    "a_ose_rate": 0.8571428571428571
+  },
+  "energy_baseline": {
+    "unk_localized": 12,
+    "unk_gt": 14,
+    "a_ose": 6,
+    "recall": 0.8571428571428571,
+    "a_ose_rate": 0.42857142857142855
+  },
+  "n_images": 400,
+  "note": "Classical energy open-set baseline on FRCNN cls logits; Tier A comparison only."
+}

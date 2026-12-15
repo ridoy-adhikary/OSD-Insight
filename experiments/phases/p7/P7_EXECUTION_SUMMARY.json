@@ -1,0 +1,14 @@
+{
+  "controller_outcome": "PHASE_COMPLETE",
+  "device": "cuda:0",
+  "elapsed_seconds": 1439.9472408294678,
+  "eval_root": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/eval_materialized",
+  "gpu_name": "NVIDIA RTX A4000",
+  "grant_instance_id": "44f687ab-901d-47e1-b289-bfe561bf4be9",
+  "n_images": 19809,
+  "ok": true,
+  "p7_auth_after": "CLOSED",
+  "p8_entered": false,
+  "phase_status_p7": "COMPLETE",
+  "started_at": "2026-11-07T22:44:20+0800"
+}

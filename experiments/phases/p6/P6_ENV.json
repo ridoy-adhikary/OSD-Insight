@@ -1,0 +1,15 @@
+{
+  "device_inventory": {
+    "cuda_available": true,
+    "device_count": 4,
+    "default_device": "cuda:0",
+    "multi_gpu_supported": false,
+    "note": "Workflow intentionally uses single GPU cuda:0"
+  },
+  "torch_version": "2.7.1+cu118",
+  "cuda_available": true,
+  "device": "cuda:0",
+  "freeze_sha256": "862d2ac8a9c6053d3d1ee58d2b8c0d064cbabd21201add149ba3933fabd809c4",
+  "p3a_sha256": "44ff5127fe1935e0ddd5441870115e7f5604e49b8f272041449c9014b0b93644",
+  "nvidia_smi": "index, name, driver_version, memory.total [MiB]\n0, NVIDIA RTX A4000, 520.61.05, 16376 MiB\n1, NVIDIA RTX A4000, 520.61.05, 16376 MiB\n2, NVIDIA RTX A4000, 520.61.05, 16376 MiB\n3, NVIDIA RTX A4000, 520.61.05, 16376 MiB"
+}

@@ -1,0 +1,79 @@
+{
+  "protocol": "R2.2.1",
+  "freeze_version": "1.0",
+  "stage_b_thresholds": {
+    "tau_d": 0.5,
+    "tau_s": 0.0,
+    "tau_r": 0.0,
+    "tau_e": -6.879452228546143,
+    "e1_tau_d": 0.55,
+    "c2_method": "c2_nor"
+  },
+  "epsilon": 0.05,
+  "m0": 0.5348726600408554,
+  "ap_procedure_version": "oi_v7_ap_v1_r2.2.1",
+  "stage_a_decisions": {
+    "u_sem_choice": "margin",
+    "rpc_decision": "drop",
+    "delta": 5.0,
+    "latency_ms_per_image": 164.1377896691362,
+    "peak_vram_mb": 650.490234375
+  },
+  "rpc_keep_drop": "drop",
+  "excluded_image_ids": [
+    "9be86e627afe9f7b",
+    "a52964795b0e2475"
+  ],
+  "gate_outcomes": {
+    "G1": true,
+    "G2": true,
+    "G3": true,
+    "G4": false
+  },
+  "code_hashes": {
+    "e1": "029c7c7606b81cf88ce9942aa9960c99a86ed551e9c47193249ceef2f2b111f9",
+    "prototypes_roi": "d755aa238534548d8d49cccec2b58ad0b1ba6b3faf40c778136e127d9a7a06c7"
+  },
+  "baselines_stage_b": {
+    "e1": {
+      "method": "e1",
+      "tau_d": 0.55,
+      "a_ose_raw": 165,
+      "recall": 0.5517241379310345,
+      "unk_gt": 493,
+      "known_mAP50": 0.49183758720755577,
+      "feasible": true,
+      "selection_rule": "min_a_ose_among_AP_feasible",
+      "n_feasible": 12,
+      "n_candidates": 20
+    },
+    "energy": {
+      "method": "energy",
+      "tau_e": -6.879452228546143,
+      "a_ose_raw": 93,
+      "recall": 0.5517241379310345,
+      "unk_gt": 493,
+      "known_mAP50": 0.48519928082823754,
+      "feasible": true,
+      "selection_rule": "min_a_ose_among_AP_feasible",
+      "n_feasible": 12,
+      "n_candidates": 25
+    },
+    "c2": {
+      "method": "c2_nor",
+      "u_sem_mode": "margin",
+      "tau_d": 0.5,
+      "tau_s": 0.0,
+      "tau_r": 0.0,
+      "a_ose_raw": 190,
+      "recall": 0.5517241379310345,
+      "unk_gt": 493,
+      "known_mAP50": 0.5045927092432976,
+      "feasible": true,
+      "selection_rule": "min_a_ose_among_AP_feasible",
+      "n_feasible": 6,
+      "n_candidates": 60
+    }
+  },
+  "sensitivity_mutates_freeze": false
+}

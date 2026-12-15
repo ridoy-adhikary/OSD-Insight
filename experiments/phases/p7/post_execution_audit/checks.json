@@ -1,0 +1,210 @@
+{
+  "failures": [],
+  "ok": true,
+  "sections": {
+    "audit": {
+      "events": [
+        {
+          "event": "GRANT_INTENT",
+          "exit_status": null,
+          "ts": "2026-11-07T22:43:40"
+        },
+        {
+          "event": "GRANT",
+          "exit_status": null,
+          "ts": "2026-11-07T22:43:40"
+        },
+        {
+          "event": "P7_EXECUTION_START",
+          "exit_status": null,
+          "ts": "2026-11-07T22:44:22"
+        },
+        {
+          "event": "CONSUME",
+          "exit_status": null,
+          "ts": "2026-11-07T22:44:23"
+        },
+        {
+          "event": "PHASE_ENTER",
+          "exit_status": null,
+          "ts": "2026-11-07T22:44:23"
+        },
+        {
+          "event": "TASK_START",
+          "exit_status": null,
+          "ts": "2026-11-07T22:44:23"
+        },
+        {
+          "event": "TASK_END",
+          "exit_status": "SUCCESS",
+          "ts": "2026-11-07T23:08:20"
+        },
+        {
+          "event": "CLOSE",
+          "exit_status": null,
+          "ts": "2026-11-07T23:08:20"
+        },
+        {
+          "event": "P7_EXECUTION_END",
+          "exit_status": null,
+          "ts": "2026-11-07T23:08:20"
+        }
+      ],
+      "n_events": 9
+    },
+    "authorization": {
+      "active_phase": null,
+      "authorized_at": "2026-11-07T22:43:40",
+      "consumed_at": "2026-11-07T22:44:23",
+      "controller_mode": "PAUSED_BLOCKED",
+      "entry_now": {
+        "ok": false,
+        "reason": "STATUS_CLOSED"
+      },
+      "expected_grant": "44f687ab-901d-47e1-b289-bfe561bf4be9",
+      "grant_instance_id": "44f687ab-901d-47e1-b289-bfe561bf4be9",
+      "grant_match": true,
+      "last_outcome": "P7_COMPLETE_AWAITING_HUMAN",
+      "manifest_digest_ok": true,
+      "p8_entered_summary": false,
+      "phase_status_p7": "COMPLETE",
+      "revoked_at": null,
+      "status": "CLOSED",
+      "stop_reason": "P7 finished; P8 NOT authorized"
+    },
+    "coverage": {
+      "coverage": "19809/19809",
+      "expected_annotations": 244707,
+      "expected_images": 19809,
+      "metrics_n_annotations": 244707,
+      "metrics_n_images": 19809,
+      "n_image_refs": 19809,
+      "n_image_refs_resolved": 19809,
+      "schema_n_annotations": 244707,
+      "schema_n_images": 19809,
+      "schema_ok": true,
+      "verify_ok": true
+    },
+    "mapping_federated": {
+      "door_excluded_metric_flag": false,
+      "eligibility_status_counts": {
+        "confirmed_negative_exhaustive": 804375,
+        "exhaustive_absent_no_gt_box": 451001,
+        "ignored": 22562451,
+        "known_positive_exhaustive": 7269,
+        "known_positive_non_exhaustive": 525,
+        "positive_unk_gt": 4606
+      },
+      "excluded_categories": [],
+      "federated_required": true,
+      "mapping_meta_sha": "d716ea428cb0ef9973c5dc2b36aa93661948b61f7a6ab24c3cfadfed13a1098a",
+      "per_class_unk_gt": {
+        "bed": 435,
+        "bicycle": 969,
+        "bowl": 940,
+        "bunk_bed": 2,
+        "cabinet": 1617,
+        "camcorder": 12,
+        "camera": 493,
+        "cupboard": 329,
+        "curtain": 976,
+        "file_cabinet": 14,
+        "guitar": 52,
+        "kitchen_sink": 129,
+        "microwave_oven": 191,
+        "mirror": 573,
+        "monitor_(computer_equipment) computer_monitor": 598,
+        "paper_plate": 170,
+        "plate": 1042,
+        "refrigerator": 406,
+        "salad_plate": 0,
+        "shower_curtain": 99,
+        "sink": 439,
+        "soup_bowl": 0,
+        "toilet": 629
+      },
+      "recalibration": false,
+      "residual_fn_risk_note": "Non-exhaustive absent unknowns are not counted as GT; unlabeled instances may cause unmeasured false negatives."
+    },
+    "metrics": {
+      "inference_failures_n": 0,
+      "methods": {
+        "c2": {
+          "a_ose_per_gt": 0.09530400395452299,
+          "a_ose_raw": 964,
+          "false_known_assignments": 964,
+          "method": "c2_nor",
+          "missed_unknown": 8574,
+          "n_images": 19809,
+          "recall": 0.15234799802273852,
+          "unk_gt": 10115,
+          "unk_localized": 1541
+        },
+        "e1": {
+          "a_ose_per_gt": 0.08442906574394464,
+          "a_ose_raw": 854,
+          "false_known_assignments": 854,
+          "method": "e1",
+          "missed_unknown": 8574,
+          "n_images": 19809,
+          "recall": 0.15234799802273852,
+          "unk_gt": 10115,
+          "unk_localized": 1541
+        },
+        "energy": {
+          "a_ose_per_gt": 0.07721206129510627,
+          "a_ose_raw": 781,
+          "false_known_assignments": 781,
+          "method": "energy",
+          "missed_unknown": 8574,
+          "n_images": 19809,
+          "recall": 0.15234799802273852,
+          "unk_gt": 10115,
+          "unk_localized": 1541
+        }
+      },
+      "outer_status": "FULL_OK",
+      "scientific_evidence": true,
+      "skipped_images_n": 0,
+      "software_test_only": false,
+      "summary_elapsed_s": 1439.9472408294678,
+      "summary_grant": "44f687ab-901d-47e1-b289-bfe561bf4be9",
+      "summary_ok": true
+    },
+    "prior_phases": {
+      "P3a": "COMPLETE",
+      "P3a_auth": "CLOSED",
+      "P5": "COMPLETE",
+      "P5_auth": "CLOSED",
+      "P6": "COMPLETE",
+      "P6_auth": "CLOSED",
+      "final_test_completed": true
+    },
+    "seals": {
+      "match": {
+        "e1": true,
+        "eval_ann": true,
+        "freeze_digest": true,
+        "freeze_file": true,
+        "mapping_meta": true
+      },
+      "values": {
+        "e1": "029c7c7606b81cf88ce9942aa9960c99a86ed551e9c47193249ceef2f2b111f9",
+        "eval_ann": "4d8da238ae56747ca97d7dfeb3c59d2b91a1ac6ae68afc9d2bd9a5603741b189",
+        "freeze_digest": "c49fee8f80a4e99c4a151ec272c8e07bfc6035010d9cdd071019420981f14c85",
+        "freeze_file": "862d2ac8a9c6053d3d1ee58d2b8c0d064cbabd21201add149ba3933fabd809c4",
+        "mapping_file": "ff3830a18457cee1f351478ed5a5bdcc710a2f90ff485f2fb1f40fbaf3a44c6d",
+        "mapping_meta": "d716ea428cb0ef9973c5dc2b36aa93661948b61f7a6ab24c3cfadfed13a1098a"
+      }
+    },
+    "tier_a": {
+      "bad": [],
+      "n": 87,
+      "ok_count": 87,
+      "pass": true
+    }
+  },
+  "warnings": [
+    "DOOR_EXCLUDED_FLAG_FALSE_IN_METRICS \u2014 record only; do not auto-repair"
+  ]
+}

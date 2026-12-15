@@ -1,0 +1,15 @@
+{
+  "step": "N1",
+  "n_images": 400,
+  "known_mAP50": 0.50469000568844,
+  "known_mAP75": 0.34674617134317703,
+  "unknown_AP50": 0.5014720269378654,
+  "wilderness_impact_proxy": -0.3024919834191076,
+  "known_mAP50_clean_images": 0.5041617722228764,
+  "known_mAP50_mixed_images": 0.6566666666666666,
+  "AUROC": 0.5721406319537161,
+  "FPR95": 0.9333333333333333,
+  "OSCR_proxy": 0.5047619047619047,
+  "n_rank_samples": 764,
+  "notes": "WI/OSCR are documented proxies suitable for Tier A analysis on this subset."
+}

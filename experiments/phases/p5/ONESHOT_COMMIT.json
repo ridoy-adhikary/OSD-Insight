@@ -1,0 +1,19 @@
+{
+  "committed": true,
+  "freeze_digest": "c49fee8f80a4e99c4a151ec272c8e07bfc6035010d9cdd071019420981f14c85",
+  "metrics_keys": [
+    "baselines",
+    "classes_present",
+    "data_evidence",
+    "data_root",
+    "live_inference",
+    "n_boxes_gt",
+    "n_images",
+    "primary",
+    "protocol",
+    "split",
+    "thresholds"
+  ],
+  "protocol": "R2.2.1",
+  "oneshot_final_test": true
+}

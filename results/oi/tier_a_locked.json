@@ -1,0 +1,94 @@
+{
+  "decision": "Tier_A_analysis",
+  "locked": true,
+  "thr": 0.45,
+  "det_thr": 0.3,
+  "known_ap": {
+    "e1_mAP50": 0.50469000568844,
+    "e5_mAP50": 0.4978014578328304,
+    "drop": 0.006888547855609606,
+    "n": 400
+  },
+  "unk_val": {
+    "e1": {
+      "unk_localized": 143,
+      "unk_gt": 236,
+      "a_ose": 143,
+      "recall": 0.6059322033898306,
+      "a_ose_rate": 0.6059322033898306
+    },
+    "e2": {
+      "unk_localized": 143,
+      "unk_gt": 236,
+      "a_ose": 143,
+      "recall": 0.6059322033898306,
+      "a_ose_rate": 0.6059322033898306
+    },
+    "e4": {
+      "unk_localized": 143,
+      "unk_gt": 236,
+      "a_ose": 143,
+      "recall": 0.6059322033898306,
+      "a_ose_rate": 0.6059322033898306
+    },
+    "e5": {
+      "unk_localized": 143,
+      "unk_gt": 236,
+      "a_ose": 138,
+      "recall": 0.6059322033898306,
+      "a_ose_rate": 0.5847457627118644
+    }
+  },
+  "unk_test": {
+    "e1": {
+      "unk_localized": 199,
+      "unk_gt": 379,
+      "a_ose": 199,
+      "recall": 0.525065963060686,
+      "a_ose_rate": 0.525065963060686
+    },
+    "e2": {
+      "unk_localized": 199,
+      "unk_gt": 379,
+      "a_ose": 199,
+      "recall": 0.525065963060686,
+      "a_ose_rate": 0.525065963060686
+    },
+    "e4": {
+      "unk_localized": 199,
+      "unk_gt": 379,
+      "a_ose": 199,
+      "recall": 0.525065963060686,
+      "a_ose_rate": 0.525065963060686
+    },
+    "e5": {
+      "unk_localized": 199,
+      "unk_gt": 379,
+      "a_ose": 195,
+      "recall": 0.525065963060686,
+      "a_ose_rate": 0.5145118733509235
+    }
+  },
+  "n_val_images": 133,
+  "n_test_images": 239,
+  "s1_known_mAP50": 0.5458766070740927,
+  "s1_unknown_counts": {
+    "all": {
+      "unk_localized": 72,
+      "unk_gt": 85,
+      "a_ose": 72
+    },
+    "near": {
+      "unk_localized": 63,
+      "unk_gt": 67,
+      "a_ose": 63
+    },
+    "far": {
+      "unk_localized": 9,
+      "unk_gt": 18,
+      "a_ose": 9
+    }
+  },
+  "why_not_tier_b": "Joint thr sweep: thr>=0.50 cuts A-OSE but known mAP drops >5%; thr=0.45 keeps known AP but A-OSE barely improves vs E1/E2/E4. Near-unknowns dominate failures (high semantic overlap).",
+  "checkpoint": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/experiments/e5_calibrated/calibration_head_fixed.pt"
+}

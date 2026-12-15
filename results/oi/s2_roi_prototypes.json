@@ -1,0 +1,26 @@
+{
+  "step": "S2_roi_prototypes",
+  "path": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/experiments/e2_semantic/known_prototypes_roi.pt",
+  "counts": {
+    "Bottle": 286,
+    "Backpack": 68,
+    "Chair": 323,
+    "Coffee cup": 63,
+    "Book": 153,
+    "Laptop": 81,
+    "Mobile phone": 53,
+    "Computer keyboard": 78,
+    "Mouse": 52,
+    "Clock": 59,
+    "Vase": 49,
+    "Umbrella": 88,
+    "Handbag": 60,
+    "Suit": 149,
+    "Hat": 60,
+    "Table": 135,
+    "Couch": 58,
+    "Television": 57,
+    "Lamp": 123,
+    "Bookcase": 56
+  }
+}

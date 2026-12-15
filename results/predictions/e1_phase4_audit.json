@@ -1,0 +1,57 @@
+{
+  "known": {
+    "tp": 354,
+    "fp": 3174,
+    "fn": 136
+  },
+  "unknown": {
+    "unk_localized": 7,
+    "unk_gt": 9,
+    "a_ose": 7
+  },
+  "examples": [
+    {
+      "oi_id": "084d79827d3d15d3",
+      "unk_localized": 1,
+      "unk_gt": 1,
+      "a_ose": 1,
+      "n_pred": 4
+    },
+    {
+      "oi_id": "091af8d4a3c6c6f1",
+      "unk_localized": 2,
+      "unk_gt": 2,
+      "a_ose": 2,
+      "n_pred": 24
+    },
+    {
+      "oi_id": "09e094375efab7fe",
+      "unk_localized": 1,
+      "unk_gt": 1,
+      "a_ose": 1,
+      "n_pred": 42
+    },
+    {
+      "oi_id": "1109ae1bfb4efe78",
+      "unk_localized": 2,
+      "unk_gt": 3,
+      "a_ose": 2,
+      "n_pred": 30
+    },
+    {
+      "oi_id": "11b06ea19b8a48d9",
+      "unk_localized": 0,
+      "unk_gt": 1,
+      "a_ose": 0,
+      "n_pred": 19
+    },
+    {
+      "oi_id": "159c27c3fcf6e267",
+      "unk_localized": 1,
+      "unk_gt": 1,
+      "a_ose": 1,
+      "n_pred": 4
+    }
+  ],
+  "split": "val"
+}

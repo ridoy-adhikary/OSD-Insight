@@ -1,0 +1,65 @@
+{
+  "auth": {
+    "grant_instance_id": "5ffb3cf5-7418-426c-ad2a-bbb3e25e84dc",
+    "revoked_at": "2026-11-07T22:23:17",
+    "status": "REVOKED"
+  },
+  "auto_grant": false,
+  "controller": {
+    "active_phase": null,
+    "mode": "PAUSED_BLOCKED",
+    "p7": "NOT_STARTED",
+    "phase_status": {
+      "P2": "COMPLETE",
+      "P3a": "COMPLETE",
+      "P3b": "NOT_REQUIRED",
+      "P4": "COMPLETE",
+      "P5": "COMPLETE",
+      "P6": "COMPLETE",
+      "P7": "NOT_STARTED"
+    },
+    "stop_reason": "P7 grant 5ffb3cf5-7418-426c-ad2a-bbb3e25e84dc REVOKED after STOPPED_ERROR; controller restored after gated_auto test wipe; research OFF; auto_grant=false; awaiting new human P7 authorization"
+  },
+  "expected_images": 19809,
+  "image_ref_coverage": "19809/19809",
+  "manifest_digest_ok": true,
+  "no_detector": true,
+  "no_inference": true,
+  "ok": true,
+  "research": "OFF",
+  "schema_n_annotations": 244707,
+  "schema_n_images": 19809,
+  "seal_match": {
+    "e1": true,
+    "eval_ann": true,
+    "freeze_digest": true,
+    "freeze_file": true,
+    "mapping_meta": true
+  },
+  "seals": {
+    "e1": "029c7c7606b81cf88ce9942aa9960c99a86ed551e9c47193249ceef2f2b111f9",
+    "eval_ann": "4d8da238ae56747ca97d7dfeb3c59d2b91a1ac6ae68afc9d2bd9a5603741b189",
+    "freeze_digest": "c49fee8f80a4e99c4a151ec272c8e07bfc6035010d9cdd071019420981f14c85",
+    "freeze_file": "862d2ac8a9c6053d3d1ee58d2b8c0d064cbabd21201add149ba3933fabd809c4",
+    "mapping_meta": "d716ea428cb0ef9973c5dc2b36aa93661948b61f7a6ab24c3cfadfed13a1098a"
+  },
+  "timings_s": {
+    "verify_lvis_root": 9.955
+  },
+  "verify_lvis_root": {
+    "boundary": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7",
+    "errors": [],
+    "exists": true,
+    "has_annotations_candidate": true,
+    "has_images_candidate": true,
+    "images_entry": "research_tier_b/datasets/lvis_p7/eval_materialized/images",
+    "images_is_symlink": true,
+    "images_resolved": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/images",
+    "n_image_refs": 19809,
+    "n_image_refs_resolved": 19809,
+    "n_jpeg_files": 1,
+    "ok": true,
+    "readable_files": 2,
+    "root": "research_tier_b/datasets/lvis_p7/eval_materialized"
+  }
+}

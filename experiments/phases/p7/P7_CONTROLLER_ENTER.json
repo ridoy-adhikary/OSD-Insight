@@ -1,0 +1,317 @@
+{
+  "next_ready": true,
+  "ok": true,
+  "outcome": "PHASE_COMPLETE",
+  "pass": true,
+  "phase": "P7",
+  "task": {
+    "exit_status": "SUCCESS",
+    "gpu_monitor_end": {
+      "ok": true,
+      "sample": {
+        "available": true,
+        "gpu_count": 4,
+        "gpus": [
+          {
+            "index": "0",
+            "mem_total": "16376",
+            "mem_used": "3106",
+            "memory_total_mb": 16376.0,
+            "memory_used_mb": 3106.0,
+            "name": "NVIDIA RTX A4000",
+            "temperature_c": 65.0,
+            "util": "0",
+            "utilization_gpu": 0.0
+          },
+          {
+            "index": "1",
+            "mem_total": "16376",
+            "mem_used": "5",
+            "memory_total_mb": 16376.0,
+            "memory_used_mb": 5.0,
+            "name": "NVIDIA RTX A4000",
+            "temperature_c": 45.0,
+            "util": "0",
+            "utilization_gpu": 0.0
+          },
+          {
+            "index": "2",
+            "mem_total": "16376",
+            "mem_used": "5",
+            "memory_total_mb": 16376.0,
+            "memory_used_mb": 5.0,
+            "name": "NVIDIA RTX A4000",
+            "temperature_c": 43.0,
+            "util": "0",
+            "utilization_gpu": 0.0
+          },
+          {
+            "index": "3",
+            "mem_total": "16376",
+            "mem_used": "38",
+            "memory_total_mb": 16376.0,
+            "memory_used_mb": 38.0,
+            "name": "NVIDIA RTX A4000",
+            "temperature_c": 40.0,
+            "util": "0",
+            "utilization_gpu": 0.0
+          }
+        ],
+        "ok": true,
+        "phase": "P7",
+        "task_id": "P7-e39a8883-fc5d-40ed-8a75-e0960796a61d",
+        "ts": "2026-11-07T23:08:20",
+        "when": "TASK_END"
+      }
+    },
+    "gpu_monitor_start": {
+      "ok": true,
+      "sample": {
+        "available": true,
+        "gpu_count": 4,
+        "gpus": [
+          {
+            "index": "0",
+            "mem_total": "16376",
+            "mem_used": "8",
+            "memory_total_mb": 16376.0,
+            "memory_used_mb": 8.0,
+            "name": "NVIDIA RTX A4000",
+            "temperature_c": 37.0,
+            "util": "0",
+            "utilization_gpu": 0.0
+          },
+          {
+            "index": "1",
+            "mem_total": "16376",
+            "mem_used": "5",
+            "memory_total_mb": 16376.0,
+            "memory_used_mb": 5.0,
+            "name": "NVIDIA RTX A4000",
+            "temperature_c": 38.0,
+            "util": "0",
+            "utilization_gpu": 0.0
+          },
+          {
+            "index": "2",
+            "mem_total": "16376",
+            "mem_used": "5",
+            "memory_total_mb": 16376.0,
+            "memory_used_mb": 5.0,
+            "name": "NVIDIA RTX A4000",
+            "temperature_c": 40.0,
+            "util": "0",
+            "utilization_gpu": 0.0
+          },
+          {
+            "index": "3",
+            "mem_total": "16376",
+            "mem_used": "38",
+            "memory_total_mb": 16376.0,
+            "memory_used_mb": 38.0,
+            "name": "NVIDIA RTX A4000",
+            "temperature_c": 38.0,
+            "util": "0",
+            "utilization_gpu": 0.0
+          }
+        ],
+        "ok": true,
+        "phase": "P7",
+        "task_id": "P7-e39a8883-fc5d-40ed-8a75-e0960796a61d",
+        "ts": "2026-11-07T22:44:23",
+        "when": "TASK_START"
+      }
+    },
+    "gpu_monitor_stats": {
+      "elapsed_s": 1437.2343611717224,
+      "interval_s": 30.0,
+      "ok": true,
+      "sample_count": 49
+    },
+    "result": {
+      "cpu_ops": [
+        "load_freeze_thresholds",
+        "lvis_category_mapping",
+        "federated_annotation_filter",
+        "a_ose_and_transfer_tables",
+        "report_write"
+      ],
+      "device_inventory": {
+        "cuda_available": true,
+        "default_device": "cuda:0",
+        "device_count": 1,
+        "multi_gpu_supported": false,
+        "note": "Workflow intentionally uses single GPU cuda:0"
+      },
+      "door_excluded": true,
+      "final_test_accessed": false,
+      "gpu_ops": [
+        "frozen_e1_forward",
+        "frozen_c2_signals",
+        "peak_vram_record"
+      ],
+      "lvis_access_blocked": false,
+      "lvis_accessed": true,
+      "lvis_evidence": {
+        "boundary": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7",
+        "errors": [],
+        "exists": true,
+        "has_annotations_candidate": true,
+        "has_images_candidate": true,
+        "images_entry": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/eval_materialized/images",
+        "images_is_symlink": true,
+        "images_resolved": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/images",
+        "n_image_refs": 19809,
+        "n_image_refs_resolved": 19809,
+        "n_jpeg_files": 1,
+        "ok": true,
+        "readable_files": 2,
+        "root": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/eval_materialized"
+      },
+      "mapping_draft_present": true,
+      "mapping_keys": [
+        "coverage",
+        "expected_eval_size",
+        "mapping",
+        "source_lvis_names"
+      ],
+      "metrics": {
+        "annotations_sha256": "4d8da238ae56747ca97d7dfeb3c59d2b91a1ac6ae68afc9d2bd9a5603741b189",
+        "c2_method": "c2_nor",
+        "checkpoint_sha256": "029c7c7606b81cf88ce9942aa9960c99a86ed551e9c47193249ceef2f2b111f9",
+        "door_excluded": false,
+        "eligibility_status_counts": {
+          "confirmed_negative_exhaustive": 804375,
+          "exhaustive_absent_no_gt_box": 451001,
+          "ignored": 22562451,
+          "known_positive_exhaustive": 7269,
+          "known_positive_non_exhaustive": 525,
+          "positive_unk_gt": 4606
+        },
+        "excluded_categories": [],
+        "federated_required": true,
+        "freeze_file_sha256": "862d2ac8a9c6053d3d1ee58d2b8c0d064cbabd21201add149ba3933fabd809c4",
+        "inference_failures": [],
+        "matching": "original_argmax",
+        "methods": {
+          "c2": {
+            "a_ose_per_gt": 0.09530400395452299,
+            "a_ose_raw": 964,
+            "false_known_assignments": 964,
+            "method": "c2_nor",
+            "missed_unknown": 8574,
+            "n_images": 19809,
+            "recall": 0.15234799802273852,
+            "unk_gt": 10115,
+            "unk_localized": 1541
+          },
+          "e1": {
+            "a_ose_per_gt": 0.08442906574394464,
+            "a_ose_raw": 854,
+            "false_known_assignments": 854,
+            "method": "e1",
+            "missed_unknown": 8574,
+            "n_images": 19809,
+            "recall": 0.15234799802273852,
+            "unk_gt": 10115,
+            "unk_localized": 1541
+          },
+          "energy": {
+            "a_ose_per_gt": 0.07721206129510627,
+            "a_ose_raw": 781,
+            "false_known_assignments": 781,
+            "method": "energy",
+            "missed_unknown": 8574,
+            "n_images": 19809,
+            "recall": 0.15234799802273852,
+            "unk_gt": 10115,
+            "unk_localized": 1541
+          }
+        },
+        "n_annotations": 244707,
+        "n_images": 19809,
+        "n_images_evaluated": 19809,
+        "n_images_listed": 19809,
+        "note": "Frozen-transfer evaluation (scientific only under authorized LVIS root)",
+        "per_class_unk_gt": {
+          "bed": 435,
+          "bicycle": 969,
+          "bowl": 940,
+          "bunk_bed": 2,
+          "cabinet": 1617,
+          "camcorder": 12,
+          "camera": 493,
+          "cupboard": 329,
+          "curtain": 976,
+          "file_cabinet": 14,
+          "guitar": 52,
+          "kitchen_sink": 129,
+          "microwave_oven": 191,
+          "mirror": 573,
+          "monitor_(computer_equipment) computer_monitor": 598,
+          "paper_plate": 170,
+          "plate": 1042,
+          "refrigerator": 406,
+          "salad_plate": 0,
+          "shower_curtain": 99,
+          "sink": 439,
+          "soup_bowl": 0,
+          "toilet": 629
+        },
+        "recalibration": false,
+        "residual_fn_risk_note": "Non-exhaustive absent unknowns are not counted as GT; unlabeled instances may cause unmeasured false negatives.",
+        "scientific_evidence": true,
+        "skipped_images": [],
+        "software_test_only": false,
+        "thresholds_source": "FREEZE.stage_b_thresholds"
+      },
+      "mode": "full",
+      "phase": "P7",
+      "plan": {
+        "cpu_ops": [
+          "load_freeze_thresholds",
+          "lvis_category_mapping",
+          "federated_annotation_filter",
+          "a_ose_and_transfer_tables",
+          "report_write"
+        ],
+        "device": "cuda:0",
+        "forbid": [
+          "lvis_recalibration",
+          "thr_retune_on_lvis",
+          "door_as_primary_unk",
+          "unauthorized_lvis_download",
+          "unk_final_test_access"
+        ],
+        "gpu_ops": [
+          "frozen_e1_forward",
+          "frozen_c2_signals",
+          "peak_vram_record"
+        ],
+        "mode": "full",
+        "notes": [
+          "Uses frozen OI FREEZE thr; no LVIS recalibration.",
+          "Door excluded from LVIS unk metrics (D2).",
+          "dry_run never opens LVIS files."
+        ],
+        "phase": "P7",
+        "protocol": "R2.2.1",
+        "tasks": [
+          "verify_freeze_and_prior_phases",
+          "require_local_lvis_readable_root",
+          "frozen_transfer_eval_no_recalibrate"
+        ]
+      },
+      "recalibration": false,
+      "software_test_only": false,
+      "status": "FULL_OK",
+      "synthetic_transfer": {
+        "door_excluded": true,
+        "n_images": 0,
+        "note": "no_lvis_io_in_dry_run"
+      },
+      "transfer_fn": "implementation.p7.transfer_eval.default_transfer_eval"
+    },
+    "task_id": "P7-e39a8883-fc5d-40ed-8a75-e0960796a61d"
+  }
+}

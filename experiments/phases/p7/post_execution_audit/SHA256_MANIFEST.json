@@ -1,0 +1,16 @@
+{
+  "research_tier_b/FREEZE.json": "862d2ac8a9c6053d3d1ee58d2b8c0d064cbabd21201add149ba3933fabd809c4",
+  "research_tier_b/datasets/lvis_p7/eval_materialized/annotations/lvis_v1_val.json": "4d8da238ae56747ca97d7dfeb3c59d2b91a1ac6ae68afc9d2bd9a5603741b189",
+  "research_tier_b/experiments/p7/P7_EXECUTION_SUMMARY.json": "6a217da306abb403c7d2e71165ccc95a741ad0e7435ed88a6e9b8e84eb147bcc",
+  "research_tier_b/experiments/p7/P7_PRE_EXEC_VERIFY.json": "f6bae760a387d50b261e29dc77c4cbabd2125557d8b6047d1a3b7b29623725b9",
+  "research_tier_b/experiments/p7/P7_TRANSFER_METRICS.json": "09b5e268d000d6bec226cb12374625089154c5d64f3815586de52d1e04032ec7",
+  "research_tier_b/experiments/p7/P7_TRANSFER_METRICS_INNER.json": "1134201158814589b4c806965fe7c526a62480aa18bc3e896af7ec6f6756873e",
+  "research_tier_b/experiments/p7/nohup_p7_20261107T224420.log": "8e46b41a2041fa99017e1e92104dce21e71da1e9320b47c188ac389cc950c984",
+  "research_tier_b/experiments/p7/post_execution_audit/SHA256_MANIFEST.json": "8a7ad29ecffcf4328cee4b1d4a0573a47c99f0929c795429fc28cac4f7158872",
+  "research_tier_b/experiments/p7/post_execution_audit/checks.json": "c23ba13b122cad02f5087ae4fe2b0088148dd8b49362d1e57cf392dc6b59d7a9",
+  "research_tier_b/gated_auto/reports/P7_POST_EXECUTION_INDEPENDENT_AUDIT.md": "f83ba718f46a6990c100cd1b46c846ddfb7e83279fd113612f49b452d6a09b06",
+  "research_tier_b/gated_auto/reports/P7_REPORTING_SEAL.json": "5d8c1144f0b89f067aba0dd3d3236b0d17ac8e0fe3305ca5a3f06e3cbb442b01",
+  "research_tier_b/gated_auto/reports/P7_REPORTING_SEAL.md": "895ccb0adf8bdee51deab0ca4838c54eed43e1c8cc854696b0af31e4d9cb5bdb",
+  "research_tier_b/reporting/p7/P7_CONSOLIDATED_RESEARCH_REPORT.md": "1c5b8e57787e0ba923f1ab1f90c8e90ea9089d2cb4f90bd665c2e772611fe65a",
+  "research_tier_b/reporting/p7/P7_MANUSCRIPT_NOTES.md": "2e07c1ea4816fcdc8300a4ac03c3b84d3db2ff915f4a1d80d6f3572eb5bc9867"
+}

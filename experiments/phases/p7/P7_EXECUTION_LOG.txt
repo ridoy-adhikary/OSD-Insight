@@ -1,0 +1,12 @@
+[2026-11-07T22:17:06] P7 execution start 2026-11-07T22:17:06+0800
+[2026-11-07T22:17:06] cwd=/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project eval_root=/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/eval_materialized
+[2026-11-07T22:17:08] VERIFY_FAIL ['P7 status=ACTIVE (need AUTHORIZED)']
+[2026-11-07T22:18:08] P7 execution start 2026-11-07T22:18:08+0800
+[2026-11-07T22:18:08] cwd=/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project eval_root=/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/eval_materialized
+[2026-11-07T22:18:11] grant_id=5ffb3cf5-7418-426c-ad2a-bbb3e25e84dc entry_path=recover_active gpu=NVIDIA RTX A4000 device=cuda:0
+[2026-11-07T22:18:12] RECOVERED_ACTIVE grant=5ffb3cf5-7418-426c-ad2a-bbb3e25e84dc
+[2026-11-07T22:18:13] ENTER_OR_RUN_FAIL {'ok': False, 'outcome': 'STOPPED_ERROR', 'phase': 'P7', 'error': 'P7 LVIS root missing annotations/images evidence: {"root": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/eval_materialized", "exists": true, "readable_files": 4, "has_annotations_candidate": true, "has_images_candidate": false, "ok": false}'}
+[2026-11-07T22:44:20] P7 execution start 2026-11-07T22:44:20+0800
+[2026-11-07T22:44:20] cwd=/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project eval_root=/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/eval_materialized
+[2026-11-07T22:44:22] grant_id=44f687ab-901d-47e1-b289-bfe561bf4be9 entry_path=consume_enter gpu=NVIDIA RTX A4000 device=cuda:0
+[2026-11-07T23:08:20] DONE elapsed_s=1439.9 summary_ok=True

@@ -1,0 +1,10 @@
+{
+  "research_tier_b/FREEZE.json": "862d2ac8a9c6053d3d1ee58d2b8c0d064cbabd21201add149ba3933fabd809c4",
+  "research_tier_b/datasets/lvis_p7/eval_materialized/annotations/lvis_v1_val.json": "4d8da238ae56747ca97d7dfeb3c59d2b91a1ac6ae68afc9d2bd9a5603741b189",
+  "research_tier_b/datasets/lvis_p7/resolved_categories.json": "ff3830a18457cee1f351478ed5a5bdcc710a2f90ff485f2fb1f40fbaf3a44c6d",
+  "research_tier_b/experiments/p7/P7_SOFTWARE_RECOVERY_READONLY_VALIDATION.json": "f1063b4fe7f0e662ebf0371961964d0e1b54739f9bb8567d0ce00bd8587ff40b",
+  "research_tier_b/gated_auto/auth/P7.json": "32bc5e2616f4c4a44a54ee0cabecce8517a6aea1e80c173156967d783f358ff5",
+  "research_tier_b/gated_auto/state/controller_state.json": "f121b1af477dfa2c8b139564c3b15491f57fa9f21c9b235027e4b8a93748375d",
+  "research_tier_b/implementation/p7/runner.py": "9e1e2b36ef17c7847e6cfe182e4775dd3c9a5cbe5093ea5be84dd1a432cb9823",
+  "research_tier_b/implementation/tests/test_p7_verify_lvis_root.py": "dbd2c405fb72cd01e7bbe201106d9e7f270155053b41d7839c907abd7aed7faf"
+}

@@ -1,0 +1,66 @@
+{
+  "phase": "P4",
+  "protocol": "R2.2.1",
+  "status": "FULL_OK",
+  "freeze_written": true,
+  "final_test_accessed": false,
+  "lvis_accessed": false,
+  "sensitivity": {
+    "rows": [
+      {
+        "tau_d": 0.45,
+        "delta": -0.05,
+        "a_ose_raw": 204,
+        "recall": 0.5517241379310345,
+        "known_mAP50": 0.5122810915112496,
+        "diagnostic_only": true,
+        "may_select_alternative_thr": false,
+        "frozen_center_tau_d": 0.5
+      },
+      {
+        "tau_d": 0.48,
+        "delta": -0.02,
+        "a_ose_raw": 193,
+        "recall": 0.5517241379310345,
+        "known_mAP50": 0.5077030241489411,
+        "diagnostic_only": true,
+        "may_select_alternative_thr": false,
+        "frozen_center_tau_d": 0.5
+      },
+      {
+        "tau_d": 0.5,
+        "delta": 0.0,
+        "a_ose_raw": 190,
+        "recall": 0.5517241379310345,
+        "known_mAP50": 0.5045927092432976,
+        "diagnostic_only": true,
+        "may_select_alternative_thr": false,
+        "frozen_center_tau_d": 0.5
+      },
+      {
+        "tau_d": 0.52,
+        "delta": 0.02,
+        "a_ose_raw": 184,
+        "recall": 0.5517241379310345,
+        "known_mAP50": 0.49949393719434737,
+        "diagnostic_only": true,
+        "may_select_alternative_thr": false,
+        "frozen_center_tau_d": 0.5
+      },
+      {
+        "tau_d": 0.55,
+        "delta": 0.05,
+        "a_ose_raw": 165,
+        "recall": 0.5517241379310345,
+        "known_mAP50": 0.49183758720755577,
+        "diagnostic_only": true,
+        "may_select_alternative_thr": false,
+        "frozen_center_tau_d": 0.5
+      }
+    ],
+    "note": "diagnostic_only_no_thr_selection",
+    "frozen_tau_d_unchanged": 0.5,
+    "source": "unk_val_cache"
+  },
+  "freeze_payload_valid": true
+}

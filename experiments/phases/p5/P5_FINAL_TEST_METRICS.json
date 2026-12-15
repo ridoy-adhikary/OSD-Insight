@@ -1,0 +1,104 @@
+{
+  "phase": "P5",
+  "protocol": "R2.2.1",
+  "grant_instance_id": "c6a88ff9-4d94-401e-a0dd-0b0a0106a844",
+  "elapsed_s": 175.99534487724304,
+  "freeze_digest": "c49fee8f80a4e99c4a151ec272c8e07bfc6035010d9cdd071019420981f14c85",
+  "final_test_accessed": true,
+  "oneshot_committed": true,
+  "lvis_accessed": false,
+  "metrics": {
+    "split": "unk-final-test",
+    "protocol": "R2.2.1",
+    "n_images": 2212,
+    "n_boxes_gt": 3260,
+    "classes_present": [
+      "Door",
+      "Bicycle",
+      "Cabinetry",
+      "Bed",
+      "Guitar"
+    ],
+    "data_root": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/open_images_v7_p1",
+    "data_evidence": {
+      "root": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/open_images_v7_p1",
+      "ok": true,
+      "annotations_csv": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/open_images_v7_p1/annotations/test_tier_b_unk_bbox.csv",
+      "images_dir": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/open_images_v7_p1/images/test",
+      "n_images": 2212,
+      "n_boxes": 3260,
+      "n_rows_skipped_other_roles": 1937,
+      "skipped_other_roles_counts": {
+        "Toilet": 66,
+        "Curtain": 222,
+        "Sink": 135,
+        "Plate": 308,
+        "Refrigerator": 125,
+        "Computer monitor": 290,
+        "Camera": 392,
+        "Microwave oven": 77,
+        "Bowl": 207,
+        "Mirror": 115
+      },
+      "classes_present": [
+        "Door",
+        "Bicycle",
+        "Cabinetry",
+        "Bed",
+        "Guitar"
+      ],
+      "missing_required_classes": [],
+      "missing_images_sample": [],
+      "overlap_dev_pool": [],
+      "overlap_val_pool": [],
+      "overlap_validation_split_ids": [],
+      "errors": [],
+      "role_filter": true
+    },
+    "thresholds": {
+      "tau_d": 0.5,
+      "tau_s": 0.0,
+      "tau_r": 0.0,
+      "tau_e": -6.879452228546143,
+      "e1_tau_d": 0.55,
+      "method": "c2_nor",
+      "u_sem_mode": "margin"
+    },
+    "primary": {
+      "unk_gt": 3260,
+      "unk_localized": 912,
+      "a_ose_raw": 487,
+      "missed_unknown": 2348,
+      "false_known_assignments": 487,
+      "n_images": 2212,
+      "method": "c2_nor",
+      "recall": 0.27975460122699386,
+      "a_ose_per_gt": 0.14938650306748466
+    },
+    "baselines": {
+      "e1": {
+        "unk_gt": 3260,
+        "unk_localized": 912,
+        "a_ose_raw": 420,
+        "missed_unknown": 2348,
+        "false_known_assignments": 420,
+        "n_images": 2212,
+        "method": "e1",
+        "recall": 0.27975460122699386,
+        "a_ose_per_gt": 0.12883435582822086
+      },
+      "energy": {
+        "unk_gt": 3260,
+        "unk_localized": 912,
+        "a_ose_raw": 301,
+        "missed_unknown": 2348,
+        "false_known_assignments": 301,
+        "n_images": 2212,
+        "method": "energy",
+        "recall": 0.27975460122699386,
+        "a_ose_per_gt": 0.09233128834355828
+      }
+    },
+    "live_inference": true
+  }
+}

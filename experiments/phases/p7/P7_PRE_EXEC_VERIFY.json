@@ -1,0 +1,17 @@
+{
+  "auth_status": "AUTHORIZED",
+  "cuda_device": "cuda:0",
+  "entry_path": "consume_enter",
+  "errors": [],
+  "eval_root": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/eval_materialized",
+  "gpu_name": "NVIDIA RTX A4000",
+  "grant_instance_id": "44f687ab-901d-47e1-b289-bfe561bf4be9",
+  "hashes": {
+    "e1": "029c7c7606b81cf88ce9942aa9960c99a86ed551e9c47193249ceef2f2b111f9",
+    "eval_ann": "4d8da238ae56747ca97d7dfeb3c59d2b91a1ac6ae68afc9d2bd9a5603741b189",
+    "freeze_digest": "c49fee8f80a4e99c4a151ec272c8e07bfc6035010d9cdd071019420981f14c85",
+    "freeze_file": "862d2ac8a9c6053d3d1ee58d2b8c0d064cbabd21201add149ba3933fabd809c4",
+    "mapping_meta": "d716ea428cb0ef9973c5dc2b36aa93661948b61f7a6ab24c3cfadfed13a1098a"
+  },
+  "ok": true
+}

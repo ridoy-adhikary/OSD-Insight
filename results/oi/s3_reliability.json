@@ -1,0 +1,8 @@
+{
+  "step": "S3_reliability",
+  "n_images": 200,
+  "mean_scale": 0.34701445389539004,
+  "mean_visibility": 0.8316681261360646,
+  "mean_cutout_consistency": 0.9247874161601066,
+  "mean_reliability": 0.7011566653847694
+}

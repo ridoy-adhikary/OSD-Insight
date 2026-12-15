@@ -1,0 +1,21 @@
+{
+  "audit_report": "research_tier_b/gated_auto/reports/P7_POST_EXECUTION_INDEPENDENT_AUDIT.md",
+  "audit_report_sha256": "f83ba718f46a6990c100cd1b46c846ddfb7e83279fd113612f49b452d6a09b06",
+  "controller_mode_unchanged_expected": "PAUSED_BLOCKED",
+  "elapsed_seconds": 21.772653818130493,
+  "ended_at": "2026-11-08T00:06:18+08:00",
+  "exit_code": 0,
+  "failures": [],
+  "inference_rerun": false,
+  "ok": true,
+  "p8_entered": false,
+  "pid": 3374983,
+  "reporting_dir": "research_tier_b/reporting/p7",
+  "reporting_seal": "research_tier_b/gated_auto/reports/P7_REPORTING_SEAL.json",
+  "started_at": "2026-11-08T00:05:56+08:00",
+  "state": "COMPLETE",
+  "verdict": "PASS",
+  "warnings": [
+    "DOOR_EXCLUDED_FLAG_FALSE_IN_METRICS \u2014 record only; do not auto-repair"
+  ]
+}
