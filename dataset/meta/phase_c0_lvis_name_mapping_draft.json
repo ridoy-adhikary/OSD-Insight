@@ -1,0 +1,369 @@
+{
+  "source_lvis_names": "TensorFlow Datasets lvis/classes.txt (planning only; not full LVIS annotations)",
+  "mapping": [
+    {
+      "oi_display_name": "Bottle",
+      "role": "known",
+      "lvis_synonyms": [
+        "bottle"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Backpack",
+      "role": "known",
+      "lvis_synonyms": [
+        "backpack"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Chair",
+      "role": "known",
+      "lvis_synonyms": [
+        "chair",
+        "armchair",
+        "folding_chair"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Coffee cup",
+      "role": "known",
+      "lvis_synonyms": [
+        "cup",
+        "mug"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Book",
+      "role": "known",
+      "lvis_synonyms": [
+        "book",
+        "hardback_book",
+        "paperback_book",
+        "booklet"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Laptop",
+      "role": "known",
+      "lvis_synonyms": [
+        "laptop_computer"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Mobile phone",
+      "role": "known",
+      "lvis_synonyms": [
+        "cellular_telephone"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Computer keyboard",
+      "role": "known",
+      "lvis_synonyms": [
+        "computer_keyboard"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Mouse",
+      "role": "known",
+      "lvis_synonyms": [
+        "mouse_(computer_equipment)"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Clock",
+      "role": "known",
+      "lvis_synonyms": [
+        "clock",
+        "wall_clock",
+        "alarm_clock"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Vase",
+      "role": "known",
+      "lvis_synonyms": [
+        "vase"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Umbrella",
+      "role": "known",
+      "lvis_synonyms": [
+        "umbrella"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Handbag",
+      "role": "known",
+      "lvis_synonyms": [
+        "handbag",
+        "shoulder_bag",
+        "clutch_bag"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Suit",
+      "role": "known",
+      "lvis_synonyms": [
+        "suit_(clothing)",
+        "dress_suit"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Hat",
+      "role": "known",
+      "lvis_synonyms": [
+        "hat",
+        "cowboy_hat",
+        "dress_hat",
+        "sunhat",
+        "beanie"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Table",
+      "role": "known",
+      "lvis_synonyms": [
+        "table",
+        "dining_table",
+        "coffee_table",
+        "kitchen_table"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Couch",
+      "role": "known",
+      "lvis_synonyms": [
+        "sofa",
+        "sofa_bed",
+        "loveseat"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Television",
+      "role": "known",
+      "lvis_synonyms": [
+        "television_set"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Lamp",
+      "role": "known",
+      "lvis_synonyms": [
+        "lamp",
+        "table_lamp",
+        "lampshade"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Bookcase",
+      "role": "known",
+      "lvis_synonyms": [
+        "bookcase"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Door",
+      "role": "unk_final",
+      "lvis_synonyms": [],
+      "mapped": false,
+      "notes": "NO direct LVIS door category in TFDS class list"
+    },
+    {
+      "oi_display_name": "Bicycle",
+      "role": "unk_final",
+      "lvis_synonyms": [
+        "bicycle"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Cabinetry",
+      "role": "unk_final",
+      "lvis_synonyms": [
+        "cabinet",
+        "cupboard",
+        "file_cabinet"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Bed",
+      "role": "unk_final",
+      "lvis_synonyms": [
+        "bed",
+        "bunk_bed"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Guitar",
+      "role": "unk_final",
+      "lvis_synonyms": [
+        "guitar"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Camera",
+      "role": "unk_val",
+      "lvis_synonyms": [
+        "camera",
+        "camcorder"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Bowl",
+      "role": "unk_val",
+      "lvis_synonyms": [
+        "bowl",
+        "soup_bowl"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Plate",
+      "role": "unk_val",
+      "lvis_synonyms": [
+        "plate",
+        "salad_plate",
+        "paper_plate"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Computer monitor",
+      "role": "unk_val",
+      "lvis_synonyms": [
+        "monitor_(computer_equipment) computer_monitor"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Curtain",
+      "role": "unk_val",
+      "lvis_synonyms": [
+        "curtain",
+        "shower_curtain"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Sink",
+      "role": "unk_dev",
+      "lvis_synonyms": [
+        "sink",
+        "kitchen_sink"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Toilet",
+      "role": "unk_dev",
+      "lvis_synonyms": [
+        "toilet"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Mirror",
+      "role": "unk_dev",
+      "lvis_synonyms": [
+        "mirror"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Refrigerator",
+      "role": "unk_dev",
+      "lvis_synonyms": [
+        "refrigerator"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Microwave oven",
+      "role": "unk_dev",
+      "lvis_synonyms": [
+        "microwave_oven"
+      ],
+      "mapped": true,
+      "notes": ""
+    },
+    {
+      "oi_display_name": "Sofa bed",
+      "role": "optional_stress",
+      "lvis_synonyms": [
+        "sofa_bed",
+        "sofa"
+      ],
+      "mapped": true,
+      "notes": ""
+    }
+  ],
+  "coverage": {
+    "known_mapped": "20/20",
+    "tier_b_unk_mapped": "14/15",
+    "critical_gap": "Door has no direct LVIS category \u2014 for LVIS transfer, either drop Door images or use proxy (doorknob) with explicit limitation"
+  },
+  "expected_eval_size": {
+    "status": "NOT_YET_COMPUTABLE",
+    "plan": "After LVIS val JSON + COCO val2017 images are authorized: count images with \u22651 mapped-known box and/or mapped Tier-B-unk box; respect not_exhaustive flags",
+    "rough_prior": "LVIS val ~19.8k images; mapped-known subset likely O(10^3)\u2013O(10^4) depending on synonyms \u2014 compute exactly post-download"
+  }
+}

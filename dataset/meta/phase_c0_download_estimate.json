@@ -1,0 +1,33 @@
+{
+  "mean_jpg_bytes": 276728,
+  "validation_all15": {
+    "have": 102,
+    "missing": 1117,
+    "est_download_GB": 0.309
+  },
+  "test_final5": {
+    "have": 48,
+    "missing": 2164,
+    "est_download_GB": 0.599
+  },
+  "test_all15_optional": {
+    "have": 109,
+    "missing": 3374,
+    "est_download_GB": 0.934
+  },
+  "train_all15_optional_not_required": {
+    "have": 287,
+    "missing": 70576,
+    "est_download_GB": 19.53
+  },
+  "minimum_required": {
+    "n_images": 3281,
+    "est_download_GB": 0.908,
+    "note": "validation images for all 15 Tier-B unk classes + test images for final-test 5"
+  },
+  "recommended": {
+    "n_images": 4491,
+    "est_download_GB": 1.243,
+    "note": "val all15 + test all15 (enables ablations on test-dev classes without train download)"
+  }
+}

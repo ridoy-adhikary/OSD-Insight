@@ -1,0 +1,157 @@
+{
+  "schema": "osd_insight_p7_runtime_mapping_correction_v1",
+  "correction_id": "2026-11-07_sofa_bed_couch_optional_stress",
+  "approved_decisions": [
+    "LVIS ID 301 (sofa_bed) must not map to Couch",
+    "LVIS ID 982 (sofa) may map to Couch if no frozen class conflict",
+    "Optional stress Sofa bed must not enter runtime known/unknown mapping",
+    "Do not assign ID 301 to unknown merely because Sofa bed is optional stress",
+    "If no valid frozen role exists, leave unmapped (or excluded per protocol)"
+  ],
+  "source_draft_path": "research_tier_b/datasets/phase_c0_lvis_name_mapping_draft.json",
+  "source_draft_sha256": "ba17771dc7ad07002d470f05aa12f124ff045fe1981ea4787f751acd471668ba",
+  "tier_b_classes_path": "research_tier_b/datasets/tier_b_oi_classes.yaml",
+  "tier_b_classes_sha256": "ddc0d1d69bdb961cda27854149f701c180e8a98aaea59e5841e0e5a7fbecf068",
+  "lvis_json": "research_tier_b/datasets/lvis_p7/annotations/lvis_v1_val.json",
+  "overlay_applied": {
+    "id": "2026-11-07_sofa_bed_couch_optional_stress",
+    "applied": [
+      {
+        "oi_display_name": "Couch",
+        "removed_synonyms": [
+          "sofa_bed"
+        ],
+        "remaining_synonyms": [
+          "sofa",
+          "loveseat"
+        ]
+      }
+    ],
+    "optional_stress_policy": "excluded_from_runtime_known_unknown_table"
+  },
+  "before": {
+    "investigation_error": "conflicting roles for category id 301: known vs unknown",
+    "build_without_corrections_but_optional_stress_skipped": "PASS_WITHOUT_CORRECTIONS",
+    "build_without_corrections_error": null,
+    "couch_synonyms_original": [
+      "sofa",
+      "sofa_bed",
+      "loveseat"
+    ],
+    "prior_resolved_path": "research_tier_b/datasets/lvis_p7/resolved_categories.BEFORE_CORRECTION.json"
+  },
+  "after": {
+    "couch_synonyms_runtime": [
+      "sofa",
+      "loveseat"
+    ],
+    "id_301": "UNMAPPED",
+    "id_982": {
+      "id": 982,
+      "name": "sofa",
+      "role": "known",
+      "oi_display_name": "Couch"
+    },
+    "id_656": {
+      "id": 656,
+      "name": "loveseat",
+      "role": "known",
+      "oi_display_name": "Couch"
+    },
+    "n_resolved": 64,
+    "validate_meta": {
+      "ok": true,
+      "n_known": 41,
+      "n_unknown": 23,
+      "n_excluded": 0,
+      "n_ignored": 0,
+      "excluded_names": [],
+      "door_excluded": false,
+      "ids": [
+        4,
+        19,
+        34,
+        35,
+        75,
+        77,
+        94,
+        127,
+        128,
+        129,
+        133,
+        139,
+        170,
+        181,
+        187,
+        189,
+        230,
+        232,
+        271,
+        275,
+        285,
+        296,
+        319,
+        344,
+        346,
+        350,
+        367,
+        393,
+        394,
+        421,
+        438,
+        464,
+        521,
+        542,
+        544,
+        609,
+        610,
+        626,
+        628,
+        631,
+        656,
+        687,
+        694,
+        698,
+        705,
+        708,
+        756,
+        758,
+        818,
+        905,
+        953,
+        957,
+        961,
+        982,
+        987,
+        1033,
+        1036,
+        1050,
+        1051,
+        1077,
+        1097,
+        1133,
+        1139,
+        1154
+      ]
+    }
+  },
+  "checks": {
+    "unique_ids": true,
+    "unique_runtime_roles_per_id": true,
+    "no_known_unknown_name_overlap": true,
+    "id_301_unmapped": true,
+    "id_982_known_couch": true,
+    "door_excluded_or_absent": true,
+    "no_optional_stress_roles": true,
+    "sofa_bed_not_unknown": true,
+    "draft_file_unchanged": true,
+    "tier_b_yaml_unchanged": true,
+    "frozen_known_includes_couch": true,
+    "frozen_optional_includes_sofa_bed": true
+  },
+  "all_required_checks_passed": true,
+  "created_at": "2026-11-07T03:35:54+08:00",
+  "resolved_categories_path": "research_tier_b/datasets/lvis_p7/resolved_categories.json",
+  "resolved_categories_sha256": "d716ea428cb0ef9973c5dc2b36aa93661948b61f7a6ab24c3cfadfed13a1098a",
+  "resolved_categories_sha256_definition": "SHA-256 of resolved_categories.json canonical JSON with sha256 field removed"
+}

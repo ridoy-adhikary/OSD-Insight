@@ -1,0 +1,69 @@
+{
+  "plan_id": "lvis_full_val_coverage_train2017",
+  "created_at": "2026-11-07T03:39:00+08:00",
+  "status": "COMPLETED",
+  "download_executed": true,
+  "why_blocked": "cleared by separate human authorization",
+  "prior_authorized_scope": {
+    "plan": "research_tier_b/datasets/lvis_p7/ACQUISITION_PLAN.json",
+    "authorized_at": "2026-11-06T13:53:14",
+    "assets": [
+      "lvis_v1_val.json.zip",
+      "val2017.zip"
+    ],
+    "explicitly_not_downloading": [
+      "lvis_v1_train.json",
+      "train2017 images",
+      "test2017"
+    ]
+  },
+  "coverage_need": {
+    "lvis_val_image_refs_total": 19809,
+    "val2017_refs": 4809,
+    "train2017_refs": 15000,
+    "val2017_present_on_disk": 4809,
+    "train2017_present_on_disk": 0,
+    "evidence": "research_tier_b/gated_auto/reports/P7_IMAGE_COVERAGE_ASSESSMENT.md"
+  },
+  "proposed_asset_if_authorized": {
+    "name": "train2017.zip",
+    "url": "http://images.cocodataset.org/zips/train2017.zip",
+    "role": "COCO 2017 train images referenced by LVIS v1 val coco_url paths",
+    "approx_size": "~18\u201319 GB compressed (verify Content-Length at download time)",
+    "license_note": "COCO images; terms at cocodataset.org \u2014 same class of public zip as val2017",
+    "destination_archive": "research_tier_b/datasets/lvis_p7/downloads/train2017.zip",
+    "destination_extract": "research_tier_b/datasets/lvis_p7/images/train2017/",
+    "preserve": [
+      "downloads/val2017.zip",
+      "images/val2017/",
+      "annotations/",
+      "resolved_categories.json"
+    ],
+    "procedure_when_authorized": [
+      "Confirm separate human acquisition authorization text",
+      "Check disk free >= ~40GB margin (archive + extract)",
+      "Resumable curl to downloads/train2017.zip (no duplicate if complete+integrity PASS)",
+      "Record URL, size, timestamp, SHA-256",
+      "ZIP integrity test before extract",
+      "Safe extract into images/ (isolated train2017/)",
+      "Re-run full 19809-image coverage validation",
+      "Do not download test2017 / LVIS train JSON / unrelated sets"
+    ]
+  },
+  "disk_free_observed_at_plan": "593G on /home/sda",
+  "p7_scientific": "still_UNAUTHORIZED_even_after_future_download",
+  "authorized_at": "2026-11-07T03:43:26+08:00",
+  "authorization_text_summary": "Human explicit auth 2026-11-07: COCO train2017 acquisition+validation only for LVIS v1 val coverage; no P7 grant/inference",
+  "completed_at": "2026-11-07T06:42:04+08:00",
+  "archive": {
+    "name": "train2017.zip",
+    "url": "http://images.cocodataset.org/zips/train2017.zip",
+    "path": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/downloads/train2017.zip",
+    "size_bytes": 19336861798,
+    "sha256": "69a8bb58ea5f8f99d24875f21416de2e9ded3178e903f1f7603e283b9e06d929",
+    "zip_integrity": "PASS",
+    "completed_at": "2026-11-07T06:42:03+08:00"
+  },
+  "validation_report": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/gated_auto/reports/P7_FULL_DATASET_VALIDATION_REPORT.md",
+  "overall_validation": "PASS"
+}

@@ -1,0 +1,9 @@
+{
+  "protocol": "R2.2.1",
+  "role": "unk-dev exclusion only",
+  "image_ids": [
+    "9be86e627afe9f7b",
+    "a52964795b0e2475"
+  ],
+  "note": "Excluded from unk-dev signal/ablation/r_pc keep-drop; remain in unk-val thr pool only."
+}

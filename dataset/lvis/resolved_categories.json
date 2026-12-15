@@ -1,0 +1,496 @@
+{
+  "ambiguous_oi": [
+    "Coffee cup",
+    "Hat"
+  ],
+  "categories": [
+    {
+      "id": 133,
+      "name": "bottle",
+      "oi_display_name": "Bottle",
+      "role": "known"
+    },
+    {
+      "id": 34,
+      "name": "backpack",
+      "oi_display_name": "Backpack",
+      "role": "known"
+    },
+    {
+      "id": 232,
+      "name": "chair",
+      "oi_display_name": "Chair",
+      "role": "known"
+    },
+    {
+      "id": 19,
+      "name": "armchair",
+      "oi_display_name": "Chair",
+      "role": "known"
+    },
+    {
+      "id": 464,
+      "name": "folding_chair",
+      "oi_display_name": "Chair",
+      "role": "known"
+    },
+    {
+      "id": 344,
+      "name": "cup",
+      "oi_display_name": "Coffee cup",
+      "role": "known"
+    },
+    {
+      "id": 708,
+      "name": "mug",
+      "oi_display_name": "Coffee cup",
+      "role": "known"
+    },
+    {
+      "id": 127,
+      "name": "book",
+      "oi_display_name": "Book",
+      "role": "known"
+    },
+    {
+      "id": 542,
+      "name": "hardback_book",
+      "oi_display_name": "Book",
+      "role": "known"
+    },
+    {
+      "id": 758,
+      "name": "paperback_book",
+      "oi_display_name": "Book",
+      "role": "known"
+    },
+    {
+      "id": 129,
+      "name": "booklet",
+      "oi_display_name": "Book",
+      "role": "known"
+    },
+    {
+      "id": 631,
+      "name": "laptop_computer",
+      "oi_display_name": "Laptop",
+      "role": "known"
+    },
+    {
+      "id": 230,
+      "name": "cellular_telephone",
+      "oi_display_name": "Mobile phone",
+      "role": "known"
+    },
+    {
+      "id": 296,
+      "name": "computer_keyboard",
+      "oi_display_name": "Computer keyboard",
+      "role": "known"
+    },
+    {
+      "id": 705,
+      "name": "mouse_(computer_equipment)",
+      "oi_display_name": "Mouse",
+      "role": "known"
+    },
+    {
+      "id": 271,
+      "name": "clock",
+      "oi_display_name": "Clock",
+      "role": "known"
+    },
+    {
+      "id": 1154,
+      "name": "wall_clock",
+      "oi_display_name": "Clock",
+      "role": "known"
+    },
+    {
+      "id": 4,
+      "name": "alarm_clock",
+      "oi_display_name": "Clock",
+      "role": "known"
+    },
+    {
+      "id": 1139,
+      "name": "vase",
+      "oi_display_name": "Vase",
+      "role": "known"
+    },
+    {
+      "id": 1133,
+      "name": "umbrella",
+      "oi_display_name": "Umbrella",
+      "role": "known"
+    },
+    {
+      "id": 35,
+      "name": "handbag",
+      "oi_display_name": "Handbag",
+      "role": "known"
+    },
+    {
+      "id": 953,
+      "name": "shoulder_bag",
+      "oi_display_name": "Handbag",
+      "role": "known"
+    },
+    {
+      "id": 275,
+      "name": "clutch_bag",
+      "oi_display_name": "Handbag",
+      "role": "known"
+    },
+    {
+      "id": 1033,
+      "name": "suit_(clothing)",
+      "oi_display_name": "Suit",
+      "role": "known"
+    },
+    {
+      "id": 394,
+      "name": "dress_suit",
+      "oi_display_name": "Suit",
+      "role": "known"
+    },
+    {
+      "id": 544,
+      "name": "hat",
+      "oi_display_name": "Hat",
+      "role": "known"
+    },
+    {
+      "id": 319,
+      "name": "cowboy_hat",
+      "oi_display_name": "Hat",
+      "role": "known"
+    },
+    {
+      "id": 393,
+      "name": "dress_hat",
+      "oi_display_name": "Hat",
+      "role": "known"
+    },
+    {
+      "id": 1036,
+      "name": "sunhat",
+      "oi_display_name": "Hat",
+      "role": "known"
+    },
+    {
+      "id": 75,
+      "name": "beanie",
+      "oi_display_name": "Hat",
+      "role": "known"
+    },
+    {
+      "id": 1050,
+      "name": "table",
+      "oi_display_name": "Table",
+      "role": "known"
+    },
+    {
+      "id": 367,
+      "name": "dining_table",
+      "oi_display_name": "Table",
+      "role": "known"
+    },
+    {
+      "id": 285,
+      "name": "coffee_table",
+      "oi_display_name": "Table",
+      "role": "known"
+    },
+    {
+      "id": 610,
+      "name": "kitchen_table",
+      "oi_display_name": "Table",
+      "role": "known"
+    },
+    {
+      "id": 982,
+      "name": "sofa",
+      "oi_display_name": "Couch",
+      "role": "known"
+    },
+    {
+      "id": 656,
+      "name": "loveseat",
+      "oi_display_name": "Couch",
+      "role": "known"
+    },
+    {
+      "id": 1077,
+      "name": "television_set",
+      "oi_display_name": "Television",
+      "role": "known"
+    },
+    {
+      "id": 626,
+      "name": "lamp",
+      "oi_display_name": "Lamp",
+      "role": "known"
+    },
+    {
+      "id": 1051,
+      "name": "table_lamp",
+      "oi_display_name": "Lamp",
+      "role": "known"
+    },
+    {
+      "id": 628,
+      "name": "lampshade",
+      "oi_display_name": "Lamp",
+      "role": "known"
+    },
+    {
+      "id": 128,
+      "name": "bookcase",
+      "oi_display_name": "Bookcase",
+      "role": "known"
+    },
+    {
+      "id": 94,
+      "name": "bicycle",
+      "oi_display_name": "Bicycle",
+      "role": "unknown"
+    },
+    {
+      "id": 181,
+      "name": "cabinet",
+      "oi_display_name": "Cabinetry",
+      "role": "unknown"
+    },
+    {
+      "id": 346,
+      "name": "cupboard",
+      "oi_display_name": "Cabinetry",
+      "role": "unknown"
+    },
+    {
+      "id": 438,
+      "name": "file_cabinet",
+      "oi_display_name": "Cabinetry",
+      "role": "unknown"
+    },
+    {
+      "id": 77,
+      "name": "bed",
+      "oi_display_name": "Bed",
+      "role": "unknown"
+    },
+    {
+      "id": 170,
+      "name": "bunk_bed",
+      "oi_display_name": "Bed",
+      "role": "unknown"
+    },
+    {
+      "id": 521,
+      "name": "guitar",
+      "oi_display_name": "Guitar",
+      "role": "unknown"
+    },
+    {
+      "id": 189,
+      "name": "camera",
+      "oi_display_name": "Camera",
+      "role": "unknown"
+    },
+    {
+      "id": 187,
+      "name": "camcorder",
+      "oi_display_name": "Camera",
+      "role": "unknown"
+    },
+    {
+      "id": 139,
+      "name": "bowl",
+      "oi_display_name": "Bowl",
+      "role": "unknown"
+    },
+    {
+      "id": 987,
+      "name": "soup_bowl",
+      "oi_display_name": "Bowl",
+      "role": "unknown"
+    },
+    {
+      "id": 818,
+      "name": "plate",
+      "oi_display_name": "Plate",
+      "role": "unknown"
+    },
+    {
+      "id": 905,
+      "name": "salad_plate",
+      "oi_display_name": "Plate",
+      "role": "unknown"
+    },
+    {
+      "id": 756,
+      "name": "paper_plate",
+      "oi_display_name": "Plate",
+      "role": "unknown"
+    },
+    {
+      "id": 698,
+      "name": "monitor_(computer_equipment) computer_monitor",
+      "oi_display_name": "Computer monitor",
+      "role": "unknown"
+    },
+    {
+      "id": 350,
+      "name": "curtain",
+      "oi_display_name": "Curtain",
+      "role": "unknown"
+    },
+    {
+      "id": 957,
+      "name": "shower_curtain",
+      "oi_display_name": "Curtain",
+      "role": "unknown"
+    },
+    {
+      "id": 961,
+      "name": "sink",
+      "oi_display_name": "Sink",
+      "role": "unknown"
+    },
+    {
+      "id": 609,
+      "name": "kitchen_sink",
+      "oi_display_name": "Sink",
+      "role": "unknown"
+    },
+    {
+      "id": 1097,
+      "name": "toilet",
+      "oi_display_name": "Toilet",
+      "role": "unknown"
+    },
+    {
+      "id": 694,
+      "name": "mirror",
+      "oi_display_name": "Mirror",
+      "role": "unknown"
+    },
+    {
+      "id": 421,
+      "name": "refrigerator",
+      "oi_display_name": "Refrigerator",
+      "role": "unknown"
+    },
+    {
+      "id": 687,
+      "name": "microwave_oven",
+      "oi_display_name": "Microwave oven",
+      "role": "unknown"
+    }
+  ],
+  "created_at": "2026-11-07T03:35:54+08:00",
+  "door_policy": "excluded_from_LVIS_unk_metrics (D2); no direct LVIS door category",
+  "draft_validation": {
+    "door_excluded": true,
+    "n_rows": 36,
+    "ok": true,
+    "optional_stress_conflict_policy": "ignored_appendix_only"
+  },
+  "mapping_status": "PASS",
+  "notes": [
+    "Original phase_c0 draft preserved unchanged on disk.",
+    "Runtime overlay only: Couch synonyms exclude sofa_bed; optional_stress omitted from runtime table.",
+    "Categories without a valid frozen runtime role are omitted (not invented)."
+  ],
+  "plan": "research_tier_b/datasets/LVIS_EVAL_PLAN.md",
+  "resolved_validation": {
+    "door_excluded": false,
+    "excluded_names": [],
+    "ids": [
+      4,
+      19,
+      34,
+      35,
+      75,
+      77,
+      94,
+      127,
+      128,
+      129,
+      133,
+      139,
+      170,
+      181,
+      187,
+      189,
+      230,
+      232,
+      271,
+      275,
+      285,
+      296,
+      319,
+      344,
+      346,
+      350,
+      367,
+      393,
+      394,
+      421,
+      438,
+      464,
+      521,
+      542,
+      544,
+      609,
+      610,
+      626,
+      628,
+      631,
+      656,
+      687,
+      694,
+      698,
+      705,
+      708,
+      756,
+      758,
+      818,
+      905,
+      953,
+      957,
+      961,
+      982,
+      987,
+      1033,
+      1036,
+      1050,
+      1051,
+      1077,
+      1097,
+      1133,
+      1139,
+      1154
+    ],
+    "n_excluded": 0,
+    "n_ignored": 0,
+    "n_known": 41,
+    "n_unknown": 23,
+    "ok": true
+  },
+  "runtime_correction_id": "2026-11-07_sofa_bed_couch_optional_stress",
+  "runtime_correction_path": "research_tier_b/datasets/lvis_p7/P7_RUNTIME_MAPPING_CORRECTION.json",
+  "schema": "osd_insight_resolved_categories_v1",
+  "sha256": "d716ea428cb0ef9973c5dc2b36aa93661948b61f7a6ab24c3cfadfed13a1098a",
+  "source_draft": "research_tier_b/datasets/phase_c0_lvis_name_mapping_draft.json",
+  "source_draft_sha256": "ba17771dc7ad07002d470f05aa12f124ff045fe1981ea4787f751acd471668ba",
+  "source_lvis_json": "research_tier_b/datasets/lvis_p7/annotations/lvis_v1_val.json",
+  "unmapped_notable": [
+    {
+      "id": 301,
+      "name": "sofa_bed",
+      "reason": "removed from Couch; optional_stress Sofa bed excluded from runtime; left unmapped"
+    }
+  ]
+}

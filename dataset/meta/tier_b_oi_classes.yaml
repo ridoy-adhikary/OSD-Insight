@@ -1,0 +1,47 @@
+protocol: option_C_oi_dev_lvis_gen
+subset_lock_note: Does NOT modify dataset/open_images_v7/classes.yaml
+known:
+- Bottle
+- Backpack
+- Chair
+- Coffee cup
+- Book
+- Laptop
+- Mobile phone
+- Computer keyboard
+- Mouse
+- Clock
+- Vase
+- Umbrella
+- Handbag
+- Suit
+- Hat
+- Table
+- Couch
+- Television
+- Lamp
+- Bookcase
+unknown_dev:
+- Sink
+- Toilet
+- Mirror
+- Refrigerator
+- Microwave oven
+unknown_val:
+- Camera
+- Bowl
+- Plate
+- Computer monitor
+- Curtain
+unknown_final_test:
+- Door
+- Bicycle
+- Cabinetry
+- Bed
+- Guitar
+optional_near_stress_diagnostic:
+- Sofa bed
+caps_soft:
+  max_images_per_class_val: 50
+  max_images_per_class_test: 50
+  note: Soft caps for download budgeting; document exceedances if sampling

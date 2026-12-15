@@ -1,0 +1,71 @@
+{
+  "ok": true,
+  "known": [
+    "Bottle",
+    "Backpack",
+    "Chair",
+    "Coffee cup",
+    "Book",
+    "Laptop",
+    "Mobile phone",
+    "Computer keyboard",
+    "Mouse",
+    "Clock",
+    "Vase",
+    "Umbrella",
+    "Handbag",
+    "Suit",
+    "Hat",
+    "Table",
+    "Couch",
+    "Television",
+    "Lamp",
+    "Bookcase"
+  ],
+  "unknown_val": [
+    "Knife",
+    "Spoon",
+    "Wine glass",
+    "Flowerpot",
+    "Pillow"
+  ],
+  "unknown_test": [
+    "Toy",
+    "Pen",
+    "Poster",
+    "Picture frame",
+    "Candle"
+  ],
+  "n_common_val_images": 214,
+  "n_common_test_images": 249,
+  "n_known_val_images": 400,
+  "n_val_boxes": 367,
+  "n_test_boxes": 478,
+  "n_known_boxes": 843,
+  "per_class_val": {
+    "Knife": 50,
+    "Spoon": 42,
+    "Wine glass": 50,
+    "Flowerpot": 50,
+    "Pillow": 23
+  },
+  "per_class_test": {
+    "Toy": 50,
+    "Pen": 50,
+    "Poster": 50,
+    "Picture frame": 50,
+    "Candle": 50
+  },
+  "cap_per_class": 50,
+  "protected_id_count": 4708,
+  "checks": {
+    "unk_val_intersect_unk_test": 0,
+    "unk_val_intersect_protected": 0,
+    "unk_test_intersect_protected": 0,
+    "known_val_intersect_unk": 0,
+    "n_unk_val_protected_hits": 0,
+    "n_unk_test_protected_hits": 0,
+    "n_val_blocked_by_prot_estimate": 24,
+    "n_test_blocked_by_prot_estimate": 30
+  }
+}

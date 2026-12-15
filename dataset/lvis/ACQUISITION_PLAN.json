@@ -1,0 +1,41 @@
+{
+  "acquisition_authorized_at": "2026-11-06T13:53:14",
+  "scope": "LVIS_ACQUISITION_AND_VALIDATION_ONLY",
+  "official_homepage": "https://www.lvisdataset.org/",
+  "citation": "Gupta, Doll\u00e1r, Girshick, LVIS, CVPR 2019",
+  "version": "LVIS v1 validation",
+  "required_assets": [
+    {
+      "name": "lvis_v1_val.json.zip",
+      "url": "https://dl.fbaipublicfiles.com/LVIS/lvis_v1_val.json.zip",
+      "role": "LVIS v1 val annotations",
+      "license_note": "LVIS annotations CC BY 4.0 (per lvisdataset.org / Ross Girshick confirmation)"
+    },
+    {
+      "name": "val2017.zip",
+      "url": "http://images.cocodataset.org/zips/val2017.zip",
+      "role": "COCO 2017 val images used by LVIS val",
+      "license_note": "COCO images; terms at cocodataset.org \u2014 public zip mirror, no account required for download"
+    }
+  ],
+  "not_downloading": [
+    "lvis_v1_train.json",
+    "train2017 images",
+    "test2017"
+  ],
+  "license_assessment": {
+    "lvis_annotations": "CC BY 4.0 \u2014 attribution required; no click-through/account observed for Facebook public files URL",
+    "coco_images": "COCO dataset images (Flickr-sourced under COCO terms); downloadable without account from images.cocodataset.org",
+    "requires_clickthrough_or_account": false,
+    "requires_payment": false,
+    "decision": "PROCEED_WITH_PUBLIC_DOWNLOAD"
+  },
+  "storage_estimate_gb": "~1.1 (val2017) + <0.2 (annotations zip)",
+  "disk_free_observed": "595G on /home/sda",
+  "subsequent_train2017_authorization": {
+    "authorized_at": "2026-11-07T03:43:26+08:00",
+    "scope": "train2017 acquisition and validation only",
+    "archive_sha256": "69a8bb58ea5f8f99d24875f21416de2e9ded3178e903f1f7603e283b9e06d929",
+    "note": "Separate human authorization 2026-11-07; not part of original 2026-11-06 grant"
+  }
+}

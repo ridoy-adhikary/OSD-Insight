@@ -1,0 +1,29 @@
+{
+  "ambiguous_oi": [
+    "Coffee cup",
+    "Hat"
+  ],
+  "ambiguous_resolved_rows": [],
+  "categories": [],
+  "created_at": "2026-11-06T16:18:58+08:00",
+  "door_policy": "excluded_from_LVIS_unk_metrics (D2); no direct LVIS door category",
+  "draft_validation": {
+    "door_excluded": true,
+    "n_rows": 36,
+    "ok": true,
+    "optional_stress_conflict_policy": "ignored_appendix_only"
+  },
+  "mapping_error": "conflicting roles for category id 301: known vs unknown",
+  "mapping_status": "FAIL",
+  "notes": [
+    "Do not invent equivalences beyond draft synonyms.",
+    "Coffee cup / Hat use synonym unions per LVIS_EVAL_PLAN (ambiguous; documented).",
+    "Categories without draft hits omitted (not silently assigned)."
+  ],
+  "plan": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/LVIS_EVAL_PLAN.md",
+  "schema": "osd_insight_resolved_categories_v1",
+  "sha256": "056e3514f0ff361f7df554a402d0a319b8f5d169ed9fd2eab6ba270163ebfe5d",
+  "source_draft": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/phase_c0_lvis_name_mapping_draft.json",
+  "source_lvis_json": "/home/sda/Users/temp_user/Ridoy/Other_Projects/DL_project/research_tier_b/datasets/lvis_p7/annotations/lvis_v1_val.json",
+  "unresolved_synonyms": []
+}

@@ -1,0 +1,171 @@
+{
+  "hash_verify": {
+    "n_protected": 87,
+    "mismatches": []
+  },
+  "class_set_disjointness": {
+    "dev\u2229val": [],
+    "dev\u2229final": [],
+    "val\u2229final": [],
+    "tb_unk\u2229known": [],
+    "tb_unk\u2229tier_a_unk": []
+  },
+  "validation_image_id_cross_role_overlaps": [
+    {
+      "A": "known",
+      "B": "unknown_dev",
+      "n_A": 2106,
+      "n_B": 136,
+      "n_intersect": 10
+    },
+    {
+      "A": "known",
+      "B": "unknown_val",
+      "n_A": 2106,
+      "n_B": 364,
+      "n_intersect": 80
+    },
+    {
+      "A": "known",
+      "B": "unknown_final_test",
+      "n_A": 2106,
+      "n_B": 780,
+      "n_intersect": 99
+    },
+    {
+      "A": "unknown_dev",
+      "B": "unknown_val",
+      "n_A": 136,
+      "n_B": 364,
+      "n_intersect": 2
+    },
+    {
+      "A": "unknown_dev",
+      "B": "unknown_final_test",
+      "n_A": 136,
+      "n_B": 780,
+      "n_intersect": 41
+    },
+    {
+      "A": "unknown_val",
+      "B": "unknown_final_test",
+      "n_A": 364,
+      "n_B": 780,
+      "n_intersect": 18
+    }
+  ],
+  "cross_split_same_role_image_id_overlaps": [
+    {
+      "A": "train:known",
+      "B": "val:known",
+      "n_A": 155661,
+      "n_B": 2106,
+      "n_intersect": 0
+    },
+    {
+      "A": "train:known",
+      "B": "test:known",
+      "n_A": 155661,
+      "n_B": 6388,
+      "n_intersect": 0
+    },
+    {
+      "A": "val:known",
+      "B": "test:known",
+      "n_A": 2106,
+      "n_B": 6388,
+      "n_intersect": 0
+    },
+    {
+      "A": "train:unknown_dev",
+      "B": "val:unknown_dev",
+      "n_A": 3938,
+      "n_B": 136,
+      "n_intersect": 0
+    },
+    {
+      "A": "train:unknown_dev",
+      "B": "test:unknown_dev",
+      "n_A": 3938,
+      "n_B": 400,
+      "n_intersect": 0
+    },
+    {
+      "A": "val:unknown_dev",
+      "B": "test:unknown_dev",
+      "n_A": 136,
+      "n_B": 400,
+      "n_intersect": 0
+    },
+    {
+      "A": "train:unknown_val",
+      "B": "val:unknown_val",
+      "n_A": 14340,
+      "n_B": 364,
+      "n_intersect": 0
+    },
+    {
+      "A": "train:unknown_val",
+      "B": "test:unknown_val",
+      "n_A": 14340,
+      "n_B": 1043,
+      "n_intersect": 0
+    },
+    {
+      "A": "val:unknown_val",
+      "B": "test:unknown_val",
+      "n_A": 364,
+      "n_B": 1043,
+      "n_intersect": 0
+    },
+    {
+      "A": "train:unknown_final_test",
+      "B": "val:unknown_final_test",
+      "n_A": 54064,
+      "n_B": 780,
+      "n_intersect": 0
+    },
+    {
+      "A": "train:unknown_final_test",
+      "B": "test:unknown_final_test",
+      "n_A": 54064,
+      "n_B": 2212,
+      "n_intersect": 0
+    },
+    {
+      "A": "val:unknown_final_test",
+      "B": "test:unknown_final_test",
+      "n_A": 780,
+      "n_B": 2212,
+      "n_intersect": 0
+    }
+  ],
+  "known_unk_cooccurrence_same_split": {
+    "validation": {
+      "known_and_any_tb_unk": 170,
+      "n_known": 2106,
+      "n_any_tb_unk": 1219
+    },
+    "test": {
+      "known_and_any_tb_unk": 541,
+      "n_known": 6388,
+      "n_any_tb_unk": 3483
+    },
+    "train": {
+      "known_and_any_tb_unk": 6972,
+      "n_known": 155661,
+      "n_any_tb_unk": 70863
+    }
+  },
+  "final_test_id_leak_checks": {
+    "final_test_ids_in_val_any_tracked_role": 0,
+    "final_test_ids_in_train_any_tracked_role": 0,
+    "note": "OI ImageIDs are split-partitioned in official releases; nonzero would be surprising"
+  },
+  "interpretation": {
+    "class_disjoint": "All class-set intersections must be empty for protocol validity",
+    "cross_split_id": "Expect 0 ImageID overlap across official OI splits",
+    "same_split_known_unk_cooccur": "Nonzero is NORMAL (multi-label images); not train/test leakage",
+    "val_cross_role": "Nonzero ImageID overlap between unk_dev and unk_val on validation means same image hosts multiple unk classes \u2014 OK if thr uses unk_val labels only; still document"
+  }
+}
